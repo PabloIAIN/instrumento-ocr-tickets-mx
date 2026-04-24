@@ -1,0 +1,59 @@
+{
+  "ticket_id": "TICKET_031",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_031.jpg",
+    "receipt_type": "farmacia",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "FARMACIAS BENAVIDES S.A.B. DE C.V.",
+      "store_rfc": "FBE-911021-5Z3",
+      "store_address": "Av. Fundadores No. 935 Int. 301 Col. Valle del Mirador Monterrey, N.L. C.P. 64750",
+      "store_phone": "8181260000",
+      "store_branch": "(M336) Suc. Carretera Montemorelos Capitan Alonso de Leon 107 Zaragoza Montemorelos, Nuevo Leon CP 67530"
+    },
+    "receipt_info": {
+      "date": "22-02-2025",
+      "time": "08:53",
+      "receipt_number": "769167",
+      "folio_fiscal": "",
+      "cashier": "11117306",
+      "terminal": "Caja: 4"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "GM HIDROCORTISONA 1% 60 GR",
+        "cnt": "1",
+        "unitprice": "129.00",
+        "price": "129.00",
+        "discount": "",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "129.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "129.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "",
+      "card_last_digits": "0310",
+      "total_items": "1"
+    }
+  },
+  "gt_text": "No. Referencia\n\n14085404769167\n\nFARMACIAS BENAVIDES S.A.B. DE C.V.(FBE-911021-5Z3)\nAv. Fundadores No. 935 Int. 301 Col. Valle del Mirador\nMonterrey, N.L. C.P. 64750\n(M336) Suc. Carretera Montemorelos\nCapitan Alonso de Leon 107 Zaragoza\nMontemorelos, Nuevo Leon CP 67530\nREGIMEN GENERAL DE LEY PERSONA MORAL\n22-02-2025 08:53 #Caja: 4 #Ticket: 769167\nGM HIDROCORTISONA 1% 60 GR 1 129.00 129.00\nTOTAL : $ 129.00\nTarjeta de Debit : $ 129.00\n\nTarjeta de Debito *************0310\nAFILIACION: 5814306 APROBACION: 001411\nARQC:1AAEB4C6D32AA552\nVENTA PROSA 129.00\n\nBENAVIDES CONMIGO:1552****829\nSaldo Actual: $2.19\n\nAsesor: 11117306\nBienestar a domicilio con envio GRATIS y otros servicios\nMARCA AL 8181260000\n\nConsulta Promociones,(*) Revisa tu historial\nde Lealtad. Factura tu ticket Descarga la APP y\nevalua nuestros servicios a traves de este codigo QR"
+}

@@ -1,0 +1,302 @@
+{
+  "ticket_id": "TICKET_011",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_011.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "NUEVA WAL MART DE MEXICO S DE RL DE CV",
+      "store_rfc": "NWM9709244W4",
+      "store_address": "NEXTENGO 78 STA. CRUZ ACAYUCAN 02770 AZCAPOTZALCO MEX CDMX",
+      "store_phone": "800 000 0022",
+      "store_branch": "UNIDAD MONTEMORELOS AV. BOLIVAR NO. 1201 COL. BARRIO DEL MEXQUITO C.P. 67501 MONTEMORELOS N.L."
+    },
+    "receipt_info": {
+      "date": "08/02/26",
+      "time": "",
+      "receipt_number": "TR# ",
+      "folio_fiscal": "",
+      "cashier": "",
+      "terminal": "TE# 004"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "ZEST JABON 1",
+        "cnt": "1",
+        "unitprice": "63.80",
+        "price": "63.80",
+        "discount": "7.80",
+        "sku": "7500906246416"
+      },
+      {
+        "group_id": 2,
+        "nm": "SUAV CS740",
+        "cnt": "3",
+        "unitprice": "24.00",
+        "price": "72.00",
+        "discount": "15.00",
+        "sku": "7509546680262"
+      },
+      {
+        "group_id": 3,
+        "nm": "SAVILE SH",
+        "cnt": "1",
+        "unitprice": "40.00",
+        "price": "40.00",
+        "discount": "0.00",
+        "sku": "7500306251947"
+      },
+      {
+        "group_id": 4,
+        "nm": "PRORG ACOND",
+        "cnt": "1",
+        "unitprice": "59.00",
+        "price": "59.00",
+        "discount": "6.00",
+        "sku": "8500001591013"
+      },
+      {
+        "group_id": 5,
+        "nm": "XTREMI GEL",
+        "cnt": "1",
+        "unitprice": "25.00",
+        "price": "25.00",
+        "discount": "0.00",
+        "sku": "7503002163023"
+      },
+      {
+        "group_id": 6,
+        "nm": "TOMAT HUAJE",
+        "cnt": "1.650",
+        "unitprice": "56.00",
+        "price": "92.40",
+        "discount": "42.90",
+        "sku": "40877"
+      },
+      {
+        "group_id": 7,
+        "nm": "LIGAS CAB",
+        "cnt": "1",
+        "unitprice": "54.00",
+        "price": "54.00",
+        "discount": "0.00",
+        "sku": "04319410316"
+      },
+      {
+        "group_id": 8,
+        "nm": "CEBOLLA BLAN",
+        "cnt": "0.435",
+        "unitprice": "25.00",
+        "price": "10.88",
+        "discount": "0.00",
+        "sku": "46633"
+      },
+      {
+        "group_id": 9,
+        "nm": "BLUE BERRY",
+        "cnt": "1",
+        "unitprice": "49.00",
+        "price": "49.00",
+        "discount": "0.00",
+        "sku": "812049006406"
+      },
+      {
+        "group_id": 10,
+        "nm": "CHAMPINON",
+        "cnt": "0.370",
+        "unitprice": "99.00",
+        "price": "36.63",
+        "discount": "0.00",
+        "sku": "40853"
+      },
+      {
+        "group_id": 11,
+        "nm": "PAPA MALLA",
+        "cnt": "1",
+        "unitprice": "28.90",
+        "price": "28.90",
+        "discount": "0.00",
+        "sku": "32265"
+      },
+      {
+        "group_id": 12,
+        "nm": "FLORETES C",
+        "cnt": "1",
+        "unitprice": "32.00",
+        "price": "32.00",
+        "discount": "0.00",
+        "sku": "7501791667760"
+      },
+      {
+        "group_id": 13,
+        "nm": "AGUACATE HAS",
+        "cnt": "1.315",
+        "unitprice": "47.90",
+        "price": "62.99",
+        "discount": "0.00",
+        "sku": "42253"
+      },
+      {
+        "group_id": 14,
+        "nm": "CALABAZA CAS",
+        "cnt": "0.455",
+        "unitprice": "25.00",
+        "price": "11.38",
+        "discount": "0.00",
+        "sku": "47890"
+      },
+      {
+        "group_id": 15,
+        "nm": "LIMON AGRIO",
+        "cnt": "0.890",
+        "unitprice": "30.00",
+        "price": "26.70",
+        "discount": "0.00",
+        "sku": "43052"
+      },
+      {
+        "group_id": 16,
+        "nm": "MAN GOLDEN B",
+        "cnt": "1",
+        "unitprice": "35.00",
+        "price": "35.00",
+        "discount": "17.50",
+        "sku": "42178"
+      },
+      {
+        "group_id": 17,
+        "nm": "GV ENSALADA",
+        "cnt": "1",
+        "unitprice": "16.50",
+        "price": "16.50",
+        "discount": "1.50",
+        "sku": "08784272073"
+      },
+      {
+        "group_id": 18,
+        "nm": "GV ELOTE",
+        "cnt": "1",
+        "unitprice": "14.50",
+        "price": "14.50",
+        "discount": "",
+        "sku": "07874272​6519"
+      },
+      {
+        "group_id": 19,
+        "nm": "CHO STRA 11",
+        "cnt": "4",
+        "unitprice": "20.00",
+        "price": "80.00",
+        "discount": "20.00",
+        "sku": "818290010308"
+      },
+      {
+        "group_id": 20,
+        "nm": "TOSTITOS V",
+        "cnt": "3",
+        "unitprice": "12.00",
+        "price": "36.00",
+        "discount": "3.00",
+        "sku": "7500478037407"
+      },
+      {
+        "group_id": 21,
+        "nm": "OREO OH 63",
+        "cnt": "2",
+        "unitprice": "10.00",
+        "price": "20.00",
+        "discount": "5.00",
+        "sku": "7622210575319"
+      },
+      {
+        "group_id": 22,
+        "nm": "OXITAL C 1",
+        "cnt": "2",
+        "unitprice": "83.00",
+        "price": "166.00",
+        "discount": "",
+        "sku": "7501258206723"
+      },
+      {
+        "group_id": 23,
+        "nm": "HARINA TRI",
+        "cnt": "2",
+        "unitprice": "15.00",
+        "price": "30.00",
+        "discount": "4.00",
+        "sku": "7501079334018"
+      },
+      {
+        "group_id": 24,
+        "nm": "AU PALOM 5",
+        "cnt": "2",
+        "unitprice": "13.00",
+        "price": "26.00",
+        "discount": "",
+        "sku": "7501791619882"
+      },
+      {
+        "group_id": 25,
+        "nm": "AU FRIJOL",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "35.00",
+        "discount": "",
+        "sku": "7501791639880"
+      },
+      {
+        "group_id": 26,
+        "nm": "ALPURA SEL",
+        "cnt": "2",
+        "unitprice": "36.00",
+        "price": "72.00",
+        "discount": "8.00",
+        "sku": "7501055905034"
+      },
+      {
+        "group_id": 27,
+        "nm": "SALADITAS",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "55.00",
+        "discount": "",
+        "sku": "7500478018192"
+      },
+      {
+        "group_id": 28,
+        "nm": "ZANAHORIA",
+        "cnt": "0.610",
+        "unitprice": "26.00",
+        "price": "15.86",
+        "discount": "6.10",
+        "sku": "40094"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "",
+      "iva_price": "39.31",
+      "iva_rate": "16.0%",
+      "ieps_price": "3.56",
+      "discount_total": "121.80",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "1161.24",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "10",
+      "total_items": "41"
+    }
+  },
+  "gt_text": "BodegaAurrera\n\nNUEVA WAL MART DE MEXICO S DE RL DE CV\nNEXTENGO 78 STA. CRUZ ACAYUCAN 02770\nAZCAPOTZALCO MEX CDMX RFC. NWM9709244W4\nUNIDAD MONTEMORELOS\nAV. BOLIVAR NO. 1201 COL. BARRIO DEL\nMEXQUITO C.P. 67501 MONTEMORELOS N.L.\n\nREGIMEN FISCAL - 601\nGENERAL DE LEY PERSONAS MORALES\nVENTA EN LINEA 800 000 0022 OPCION 3\n\nTDA#1582 OP#00000008 TE# 004 TR#\n7500906246416 ZEST JABON 1\nRebaja 1X$56 $ -7.80\n7509546680262 SUAV CS740\n3 X $24.00 $ 72.00A\nRebaja 1X$19 $ -15.00\n7500306251947 SAVILE SH $ 40.00A\n8500001591013 PRORG ACOND $ 59.00A\nRebaja 1X$53 $ -6.00\n7503002163023 XTREMI GEL $ 25.00A\n40877 TOMAT HUAJE\n1.650 KGS A 56.00/KG $ 92.40T\nJITO $30 KG $ -42.90\n04319410316 LIGAS CAB $ 54.00A\n46633 CEBOLLA BLAN\n0.435 KGS A 25.00/KG $ 10.88T\n812049006406 BLUE BERRY $ 49.00T\n40853 CHAMPINON\n0.370 KGS A 99.00/KG $ 36.63T\n32265 PAPA MALLA $ 28.90T\n7501791667760 FLORETES C $ 32.00T\n42253 AGUACATE HAS\n1.315 KGS A 47.90/KG $ 62.99T\n47890 CALABAZA CAS\n0.455 KGS A 25.00/KG $ 11.38T\n43052 LIMON AGRIO\n0.890 KGS A 30.00/KG $ 26.70T\n42178 MAN GOLDEN B $ 35.00T\nRebaja 1X$14.5 $ -17.50\n08784272073 GV ENSALADA $ 16.50T\nRebaja 1X$ $ -1.50\n07874272​6519 GV ELOTE $ 14.50T\n818290010308 CHO STRA 11\n4 X $20.00 $ 80.00T\nRebaja 1X$15 $ -20.00\n7500478037407 TOSTITOS V\n3 X $12.00 $ 36.00C\nRebaja 1X$1 $ -3.00\n7622210575319 OREO OH 63\n2 X $10.00 $ 20.00C\nCOMBINA 2X$15 $ -5.00\n7501258206723 OXITAL C 1\n2 X $83.00 $ 166.00T\n7501079334018 HARINA TRI\n2 X $15.00 $ 30.00T\nRebaja 1X$13 $ -4.00\n7501791619882 AU PALOM 5\n2 X $13.00 $ 26.00T\n7501791639880 AU FRIJOL $ 35.00T\n7501055905034 ALPURA SEL\n2 X $36.00 $ 72.00T\nRebaja 1X$32 $ -8.00\n7500478018192 SALADITAS $ 55.00T\n\nTOTAL $ 1,161.24\n\nDEBITO PROSA $ 1,161.24\nCAMBIO $ 0.00\n\nUN MIL CIENTO SESENTA Y UN PESOS 24/10\n0 M.N.\n\nTARJETA: VISA DEBITO\nCUENTA: **10 I\nIMPORTE: 1,161.24\nAUTORIZACION: 001539\nAFILIACION: 4638946\nAID: A0000000031010\nARQC: F7615D7DD511E9A9\n\nBENEFICIOS 0\n\nBeneficios Disponibles\nNombre Cliente:\nConsulta tus beneficios y mas en\nwww.bodegaaurrera.com.mx/beneficios\n\nIVA 16.0% $ 245.69 $ 39.31\nIEPS 8.0% $ 44.44 $ 3.56\n\nIVA $ 39.31\n\nUSTED AHORRO $ 121.80\nARTICULOS VENDIDOS 41\n\nFU# v8M/Ju umzmRS QnvpXA 05EwJ\nTC# 2282490791464093303225\n\nTS:010326143916\nComo te atendimos?\nwww.miopinionwmx.com\nNecesitas ayuda ahora?\n800 000 0022\n\nPRECIOS BAJOS TODOS LOS DIAS\n\nConsulta nuestro aviso de privacidad\nhttps://bit.ly/privacidadwm"
+}

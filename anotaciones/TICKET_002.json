@@ -1,0 +1,68 @@
+{
+  "ticket_id": "TICKET_002",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_002.jpg"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "ALIMENTOS INTEGRONATURALES, S",
+      "store_rfc": "AIN8002073EA",
+      "store_address": "INT UNIVERSIDAD DE MONTEMOREL MONTEMORELOS,NUEVO LEON 67510",
+      "store_phone": "826 263 2142",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "22/01/2026",
+      "time": "2:04:36 PM",
+      "receipt_number": "742626",
+      "folio_fiscal": "",
+      "cashier": "Raquel de Ochoa",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Mandarina",
+        "cnt": "0.145",
+        "unitprice": "53.00",
+        "price": "7.69",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "Manzana Golden Amarilla",
+        "cnt": "0.2",
+        "unitprice": "87.00",
+        "price": "17.40",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "25.09",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "25.09",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "",
+      "total_items": "2"
+    }
+  },
+  "gt_text": "ALIMENTOS INTEGRONATURALES, S\nAIN8002073EA\nINT UNIVERSIDAD DE MONTEMOREL\nMONTEMORELOS,NUEVO LEON\n67510\nsoymartcfdi@colpac.com.mx\n826 263 2142\n\nNo. TICKET: 742626\nFECHA: 22/01/2026\nHORA: 2:04:36 PM\n\nCANT PCIO U. %DESCIMPORTE\n\nMandarina\n0.145 53.00 0.00 7.69\n\nManzana Golden Amarilla\n0.2 87.00 0.00 17.40\n\nTOTAL: 25.09\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 0.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 25.09\nCREDITO: 0.00\nCAMBIO: 0.00\n\nCAJA\nCaja Raquel de Ochoa\nCLIENTE\nPublico en General\nCAJERO\nRaquel de Ochoa\n\nGracias por su compra\nwww.colpac.com.mx"
+}

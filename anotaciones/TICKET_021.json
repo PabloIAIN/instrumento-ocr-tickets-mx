@@ -1,0 +1,320 @@
+{
+  "ticket_id": "TICKET_021",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_021.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "LA MISION SUPERMERCADOS",
+      "store_rfc": "MSU940322LJ4",
+      "store_address": "Diaz Ordaz 901 Centro LINARES",
+      "store_phone": "8261640007",
+      "store_branch": "MONTEMORELOS"
+    },
+    "receipt_info": {
+      "date": "2/6/2026",
+      "time": "05:20:20 p.m.",
+      "receipt_number": "202602061714",
+      "folio_fiscal": "",
+      "cashier": "DIANA GUADALUPE TAMEZ YERENA",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "HUEVO BLAN",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "76.50",
+        "discount": "14.40",
+        "sku": "0781718689120"
+      },
+      {
+        "group_id": 2,
+        "nm": "FRESAS PZA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "46.50",
+        "discount": "7.45",
+        "sku": "23"
+      },
+      {
+        "group_id": 3,
+        "nm": "CHILCHOTA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "28.39",
+        "discount": "4.81",
+        "sku": "7501303994575"
+      },
+      {
+        "group_id": 4,
+        "nm": "FILETE DE",
+        "cnt": "1.128",
+        "unitprice": "",
+        "price": "20.50",
+        "discount": "1.00",
+        "sku": "1002"
+      },
+      {
+        "group_id": 5,
+        "nm": "CHILCHOTA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "69.82",
+        "discount": "9.02",
+        "sku": "7501303994575"
+      },
+      {
+        "group_id": 6,
+        "nm": "JENGIBRE KG",
+        "cnt": "0.075",
+        "unitprice": "",
+        "price": "20.50",
+        "discount": "1.00",
+        "sku": "3177"
+      },
+      {
+        "group_id": 7,
+        "nm": "BETABEL KG",
+        "cnt": "0.49",
+        "unitprice": "",
+        "price": "8.06",
+        "discount": "2.43",
+        "sku": "242"
+      },
+      {
+        "group_id": 8,
+        "nm": "CHILE MORRON VE",
+        "cnt": "0.45",
+        "unitprice": "",
+        "price": "14.68",
+        "discount": "4.90",
+        "sku": "263"
+      },
+      {
+        "group_id": 9,
+        "nm": "AGUACATE HASS K",
+        "cnt": "1.87",
+        "unitprice": "",
+        "price": "13.48",
+        "discount": "2.50",
+        "sku": "200"
+      },
+      {
+        "group_id": 10,
+        "nm": "FILETE DE",
+        "cnt": "0.914",
+        "unitprice": "",
+        "price": "78.45",
+        "discount": "11.22",
+        "sku": "1002"
+      },
+      {
+        "group_id": 11,
+        "nm": "DANONE YOG.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "56.58",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 12,
+        "nm": "NOPAL PICA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "61.90",
+        "discount": "7.31",
+        "sku": "7501032398439"
+      },
+      {
+        "group_id": 13,
+        "nm": "BERENJENA KG",
+        "cnt": "0.36",
+        "unitprice": "",
+        "price": "14.95",
+        "discount": "3.00",
+        "sku": ""
+      },
+      {
+        "group_id": 14,
+        "nm": "LACMENO QU.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "19.26",
+        "discount": "5.94",
+        "sku": "7503006791123"
+      },
+      {
+        "group_id": 15,
+        "nm": "COLIFLOR",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "129.90",
+        "discount": "8.55",
+        "sku": "223"
+      },
+      {
+        "group_id": 16,
+        "nm": "LIMON KG",
+        "cnt": "0.505",
+        "unitprice": "",
+        "price": "52.95",
+        "discount": "4.04",
+        "sku": "113"
+      },
+      {
+        "group_id": 17,
+        "nm": "CILANTRO P.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "20.17",
+        "discount": "",
+        "sku": "220"
+      },
+      {
+        "group_id": 18,
+        "nm": "AJO KG",
+        "cnt": "0.17",
+        "unitprice": "",
+        "price": "6.95",
+        "discount": "3.00",
+        "sku": "153"
+      },
+      {
+        "group_id": 19,
+        "nm": "LA VILLITA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "13.18",
+        "discount": "2.55",
+        "sku": "7501040080319"
+      },
+      {
+        "group_id": 20,
+        "nm": "FRESAS PZA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "39.90",
+        "discount": "21.10",
+        "sku": "23"
+      },
+      {
+        "group_id": 21,
+        "nm": "TORTILLA DE MAI",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "46.50",
+        "discount": "7.45",
+        "sku": "10"
+      },
+      {
+        "group_id": 22,
+        "nm": "CHAMPIDONE",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "20.90",
+        "discount": "",
+        "sku": "7501024202010"
+      },
+      {
+        "group_id": 23,
+        "nm": "CHAMPIDONE",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "33.95",
+        "discount": "10.00",
+        "sku": "7501024202010"
+      },
+      {
+        "group_id": 24,
+        "nm": "CHAMPIDONE",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "33.95",
+        "discount": "10.00",
+        "sku": "7501024202010"
+      },
+      {
+        "group_id": 25,
+        "nm": "ALPURA MED.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "12.50",
+        "discount": "1.40",
+        "sku": "7501055911639"
+      },
+      {
+        "group_id": 26,
+        "nm": "APIO PAIS KG",
+        "cnt": "0.705",
+        "unitprice": "23.95",
+        "price": "16.88",
+        "discount": "2.00",
+        "sku": "230"
+      },
+      {
+        "group_id": 27,
+        "nm": "SANTA CLAR.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "32.20",
+        "discount": "",
+        "sku": "7501296600126"
+      },
+      {
+        "group_id": 28,
+        "nm": "CARNATION",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "25.40",
+        "discount": "",
+        "sku": "7501058611062"
+      },
+      {
+        "group_id": 29,
+        "nm": "D GARI POL.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "13.50",
+        "discount": "",
+        "sku": "735257002490"
+      },
+      {
+        "group_id": 30,
+        "nm": "HUELLITAS",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "0.61",
+        "discount": "",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "1029.00",
+      "iva_price": "0.00",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "145.57",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "1029.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "",
+      "card_last_digits": "66",
+      "total_items": "30"
+    }
+  },
+  "gt_text": "LA MISION SUPERMERCADOS\nMONTEMORELOS\nDiaz Ordaz 901 Centro LINARES\n8261640007\nMSU940322LJ4\n\nFecha:2/6/2026 05:20:20 p. m.\nTransaccion:202602061714\n1 HUEVO BLAN 0781718689120 $76.50\nOrig: $90.07 Ahorro: $14.40\nFRESAS PZA 23 Ahorro: $7.45 $46.50\nTOMATE HUAJE $53.95\n1.355KILOS $... 235 Ahorro: $7.45\n1 CHILCHOTA 7501303994575 $28.39\nOrig: $24.50 Ahorro: $4.81\n1.128FILETE DE 1002 Ahorro: $1.00 $20.50\n1 CHILCHOTA 7501303994575 $69.82\nOrig: $21.50 Ahorro: $9.02\nJENGIBRE KG $20.50\n0.075KILOS 3177\nOrig: $107.50 Ahorro: $1.00\nBETABEL KG $139.95 242 $8.06\n0.49KILOS $29.95 Ahorro: $2.43\nCHILE MORRON VE 263 $14.68\n0.45KILOS $29.95\nOrig: $35.50 Ahorro: $4.90\nAGUACATE HASS K 200 $13.48\n1.87KILOS $41.95\nOrig: Ahorro: $2.50\n0.914FILETE DE 1002 Ahorro: $11.22 $78.45\nOrig: $69.90\nDANONE YOG. 7501... $56.58\nNOPAL PICA 7501032398439 Ahorro: $7.31 $61.90\nOrig: $17... 239\nBERENJENA KG 95 $14.95\n0.36KILOS $53.50\nOrig: $70.00 Ahorro: $3.00\n1 LACMENO QU. 7503006791123 Ahorro: $5.94 $19.26\nCOLIFLOR 223 $129.90\nOrig: $61.50\nLIMON KG 113 Ahorro: $8.55 $52.95\n0.505KILOS $39.95\nOrig: $47.95 Ahorro: $4.04\n1 CILANTRO P. 220 $20.17\nOrig: $9.95 Ahorro: $3.00\nAJO KG 153 $6.95\n0.17KILOS $77.50\nOrig: $92.50 Ahorro: $3.00\n1 LA VILLITA 7501040080319 Ahorro: $2.55 $13.18\n1 Orig: $61.00 $39.90\nFRESAS PZA 23 Ahorro: $21.10\nTORTILLA DE MAI 10 Ahorro: $7.45 $46.50\n1KILOS $20.90\n1 CHAMPIDONE 7501024202010 $20.90\nOrig: $43.95 Ahorro: $10.00\n1 CHAMPIDONE 7501024202010 $33.95\nOrig: $43.95 Ahorro: $10.00\n1 CHAMPIDONE 7501024202010 $33.95\n1 ALPURA MED. 7501055911639 Ahorro: $1.40 $12.50\nAPIO PAIS KG 230 $16.88\n0.705KILOS $23.95\nOrig: $27.50 Ahorro: $2.00\n1 SANTA CLAR. 7501296600126 $32.20\n1 CARNATION 7501058611062 $25.40\n1 D GARI POL. 735257002490 $13.50\nHUELLITAS $0.61\nSubTotal: $1,029.00\nImpuestos: $0.00\nTotal: $1,029.00\nSANTANDER P.E.\nNum. Aut:644645. Referencia:636318******66\n23 $800.00\nSANTANDER P.E.\nNum. Aut:001533. Referencia:418914******03\n10 $229.00\nTotal en letra( Un Mil Veintinueve PESOS 00/\n100 M.N. )\nArticulos Comprados: 30\nPuntos acumulados por esta venta: 0\n\nSu Ahorro: $145.57\nEn La Mision sabemos lo que prefieres!!!\nLe Atendio: DIANA GUADALUPE TAMEZ YERENA\nCajero: DIANA GUADALUPE TAMEZ YERENA\n\n*202602061714*"
+}

@@ -1,0 +1,194 @@
+{
+  "ticket_id": "TICKET_034",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_034.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "NUEVA WAL MART DE MEXICO S DE RL DE CV",
+      "store_rfc": "NWM9709244W4",
+      "store_address": "NEXTENGO 78 STA. CRUZ ACAYUCAN 02770 AZCAPOTZALCO MEX CDMX",
+      "store_phone": "800 999 7267",
+      "store_branch": "UNIDAD SAMS CERRO DE LA SILLA AV PABLO LIVAS #2050 COL. LA QUINTA GUADALUPE, NUEVO LEON, C.P. 67170"
+    },
+    "receipt_info": {
+      "date": "17/11/25",
+      "time": "17:24",
+      "receipt_number": "TR# 00887",
+      "folio_fiscal": "",
+      "cashier": "",
+      "terminal": "TE# 064"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "BROCOLI",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "57.29",
+        "discount": "",
+        "sku": "69438"
+      },
+      {
+        "group_id": 2,
+        "nm": "ENS ITALIANA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "55.24",
+        "discount": "",
+        "sku": "555252"
+      },
+      {
+        "group_id": 3,
+        "nm": "PIMIENTO MIX",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "45.01",
+        "discount": "",
+        "sku": "66912"
+      },
+      {
+        "group_id": 4,
+        "nm": "PAPA RUSSEL",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "137.05",
+        "discount": "48.08",
+        "sku": "981023015"
+      },
+      {
+        "group_id": 5,
+        "nm": "F10",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "165.73",
+        "discount": "",
+        "sku": "980016"
+      },
+      {
+        "group_id": 6,
+        "nm": "Hotdog Polaco",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "59.33",
+        "discount": "",
+        "sku": "98971"
+      },
+      {
+        "group_id": 7,
+        "nm": "MM QUESO CAB",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "131.97",
+        "discount": "",
+        "sku": "981002212"
+      },
+      {
+        "group_id": 8,
+        "nm": "2KG MANGO MM",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "172.89",
+        "discount": "",
+        "sku": "981010320"
+      },
+      {
+        "group_id": 9,
+        "nm": "FILETILAPIA",
+        "cnt": "1.022",
+        "unitprice": "131.97",
+        "price": "134.85",
+        "discount": "",
+        "sku": "981017063"
+      },
+      {
+        "group_id": 10,
+        "nm": "1.2 ARAND 0%",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "131.97",
+        "discount": "26.39",
+        "sku": "135298"
+      },
+      {
+        "group_id": 11,
+        "nm": "MILPA REAL",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "70.59",
+        "discount": "",
+        "sku": "980014361"
+      },
+      {
+        "group_id": 12,
+        "nm": "1KG MENONITA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "171.86",
+        "discount": "18.41",
+        "sku": "96012"
+      },
+      {
+        "group_id": 13,
+        "nm": "MILANESA POL",
+        "cnt": "1.960",
+        "unitprice": "116.62",
+        "price": "228.58",
+        "discount": "",
+        "sku": "292524"
+      },
+      {
+        "group_id": 14,
+        "nm": "TARTA FRUTAL",
+        "cnt": "1.000",
+        "unitprice": "264.96",
+        "price": "264.96",
+        "discount": "",
+        "sku": "981012027"
+      },
+      {
+        "group_id": 15,
+        "nm": "9LTS/ENSUENO",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "234.27",
+        "discount": "41.94",
+        "sku": "431319"
+      },
+      {
+        "group_id": 16,
+        "nm": "MAS COLOR",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "301.78",
+        "discount": "41.94",
+        "sku": "63252"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "",
+      "iva_price": "62.36",
+      "iva_rate": "16.0%",
+      "ieps_price": "19.63",
+      "discount_total": "176.76",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "2186.64",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "71",
+      "total_items": "16"
+    }
+  },
+  "gt_text": "sam's club\n\nNUEVA WAL MART DE MEXICO S DE RL DE CV\nNEXTENGO 78 STA. CRUZ ACAYUCAN 02770\nAZCAPOTZALCO MEX CDMX RFC. NWM9709244W4\n\nUNIDAD SAMS CERRO DE LA SILLA\nAV PABLO LIVAS #2050 COL. LA QUINTA\nGUADALUPE, NUEVO LEON, C.P. 67170\nREGIMEN FISCAL 601\nGENERAL DE LEY PERSONAS MORALES\nESTE COMPROBANTE NO ES VALIDO PARA\nEFECTOS FISCALES\n\nTDA#4991 OP#00000737 TE# 064 TR# 00887\nRFC SIN R.F.C.\nSOCIO: XXXXXXXXXXXXXXX6982 CAT: BENEFITS\nYared XXXXXX XXXXXX XXXXXX\n\n69438 BROCOLI $ 57.29T\n555252 ENS ITALIANA $ 55.24T\n66912 PIMIENTO MIX $ 45.01I\n981023015 PAPA RUSSEL $ 137.05I\nPromocion Especial -48.08\n980016 F10 $ 165.73T\n98971 Hotdog Polaco $ 59.33I\n981002212 MM QUESO CAB $ 131.97T\n981010320 2KG MANGO MM $ 172.89I\n981017063 FILETILAPIA\n1.022 KGS A 131.97/KG $ 134.85I\n135298 1.2 ARAND 0% $ 131.97T\nAhorro Incluido -26.39\n980014361 MILPA REAL $ 70.59I\n96012 1KG MENONITA $ 171.86I\nEvento $ -18.41\n292524 MILANESA POL\n1.960 KGS A 116.62/KG $ 228.58I\n981012027 TARTA FRUTAL\n1.000 KGS A 264.96/KG $ 264.96C\n431319 9LTS/ENSUENO $ 234.27A\nPromocion Especial -41.94\n63252 MAS COLOR $ 301.78A\nEvento -41.94\n\nAJUSTE AL CLIENTE $ 2,186.64\n\nTOTAL $ 2,186.64\n\nBANCOMER $ 2,186.64\nCAMBIO $ 0.00\n\nDOS MIL CIENTO OCHENTA Y SEIS PESOS 64/\n100 M.N.\n\nTARJETA: Mastercard\nCUENTA: **71 I\nIMPORTE: 2,186.64\nAUTORIZACION: 308662\nAFILIACION: 6468797\nAID: A0000000041010\nARQC: 169536404538853I\n\nIVA 16.0% $ 389.80 $ 62.36\nIEPS 8.0% $ 245.33 $ 19.63\n\nTOTAL IVA $ 62.36\nTOTAL IEPS $ 19.63\n\nUSTED AHORRO $ 176.76\nARTICULOS VENDIDOS 16\n\nTC# 10830616163270054755​74\n\nTS:17112517190​3\n\n17/11/25 17:24:31"
+}

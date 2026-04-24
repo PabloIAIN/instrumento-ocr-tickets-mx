@@ -1,0 +1,284 @@
+{
+  "ticket_id": "TICKET_009",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_009.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "NUEVA WAL MART DE MEXICO S DE RL DE CV",
+      "store_rfc": "NWM9709244W4",
+      "store_address": "NEXTENGO 78 STA. CRUZ ACAYUCAN 02770 AZCAPOTZALCO MEX CDMX",
+      "store_phone": "800 000 0022",
+      "store_branch": "UNIDAD MONTEMORELOS AV. BOLIVAR NO. 1201 COL. BARRIO DEL MEXQUITO C.P. 67501 MONTEMORELOS N.L."
+    },
+    "receipt_info": {
+      "date": "08/02/26",
+      "time": "14:03",
+      "receipt_number": "TR# 01951",
+      "folio_fiscal": "",
+      "cashier": "",
+      "terminal": "TE# 003"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "HERD ATU 1",
+        "cnt": "8",
+        "unitprice": "22.00",
+        "price": "176.00",
+        "discount": "48.00",
+        "sku": "7501003101/206"
+      },
+      {
+        "group_id": 2,
+        "nm": "PERSIL4.65",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "141.00",
+        "discount": "",
+        "sku": "7501199413997"
+      },
+      {
+        "group_id": 3,
+        "nm": "CEREAL",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "32.00",
+        "discount": "6.00",
+        "sku": "0943310438​50"
+      },
+      {
+        "group_id": 4,
+        "nm": "LIMON AGRIO",
+        "cnt": "0.485",
+        "unitprice": "35.00",
+        "price": "16.98",
+        "discount": "",
+        "sku": "43052"
+      },
+      {
+        "group_id": 5,
+        "nm": "BAR C NIEV",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "10.00",
+        "discount": "",
+        "sku": "8076809587228"
+      },
+      {
+        "group_id": 6,
+        "nm": "PLATANO CHIA",
+        "cnt": "1.320",
+        "unitprice": "25.00",
+        "price": "33.00",
+        "discount": "",
+        "sku": "40112"
+      },
+      {
+        "group_id": 7,
+        "nm": "BOLILLO",
+        "cnt": "5",
+        "unitprice": "1.90",
+        "price": "9.50",
+        "discount": "",
+        "sku": "31"
+      },
+      {
+        "group_id": 8,
+        "nm": "MENON BLOQ",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "103.00",
+        "discount": "",
+        "sku": "7501669897527"
+      },
+      {
+        "group_id": 9,
+        "nm": "QSO COTTAG",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "65.00",
+        "discount": "",
+        "sku": "7501020513295"
+      },
+      {
+        "group_id": 10,
+        "nm": "PAPA MALLA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "25.00",
+        "discount": "",
+        "sku": "32265"
+      },
+      {
+        "group_id": 11,
+        "nm": "FLORETES C",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "32.00",
+        "discount": "",
+        "sku": "7501791667760"
+      },
+      {
+        "group_id": 12,
+        "nm": "TOMAT HUAJE",
+        "cnt": "1.515",
+        "unitprice": "15.00",
+        "price": "22.73",
+        "discount": "",
+        "sku": "40877"
+      },
+      {
+        "group_id": 13,
+        "nm": "FIJ MAQUIL",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "64.99",
+        "discount": "",
+        "sku": "7502227340288"
+      },
+      {
+        "group_id": 14,
+        "nm": "CEBOLLA BLAN",
+        "cnt": "0.570",
+        "unitprice": "25.00",
+        "price": "14.25",
+        "discount": "",
+        "sku": "46633"
+      },
+      {
+        "group_id": 15,
+        "nm": "KOL DLX 5",
+        "cnt": "2",
+        "unitprice": "65.01",
+        "price": "130.02",
+        "discount": "",
+        "sku": "4068359148251"
+      },
+      {
+        "group_id": 16,
+        "nm": "FIBRA SCOT",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "15.00",
+        "discount": "",
+        "sku": "7501023126416"
+      },
+      {
+        "group_id": 17,
+        "nm": "BLUE BERRY",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "49.00",
+        "discount": "",
+        "sku": "812049006406"
+      },
+      {
+        "group_id": 18,
+        "nm": "GV EVAPORA",
+        "cnt": "2",
+        "unitprice": "15.50",
+        "price": "31.00",
+        "discount": "",
+        "sku": "7501791670777"
+      },
+      {
+        "group_id": 19,
+        "nm": "SERP NEGRA",
+        "cnt": "2",
+        "unitprice": "27.00",
+        "price": "54.00",
+        "discount": "",
+        "sku": "8410344320023"
+      },
+      {
+        "group_id": 20,
+        "nm": "MEDIA CREM",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "15.00",
+        "discount": "",
+        "sku": "7506495020224"
+      },
+      {
+        "group_id": 21,
+        "nm": "HARINA TRI",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "15.00",
+        "discount": "2.00",
+        "sku": "7501079334018"
+      },
+      {
+        "group_id": 22,
+        "nm": "HEINZ MAYON",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "87.00",
+        "discount": "22.00",
+        "sku": "608875001209"
+      },
+      {
+        "group_id": 23,
+        "nm": "ASEPXIA JB",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "22.00",
+        "discount": "3.00",
+        "sku": "650240074295"
+      },
+      {
+        "group_id": 24,
+        "nm": "CHIPOTLE",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "22.50",
+        "discount": "",
+        "sku": "04274324​0337"
+      },
+      {
+        "group_id": 25,
+        "nm": "PONTO SARDI",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "33.00",
+        "discount": "",
+        "sku": "7310820071​36"
+      },
+      {
+        "group_id": 26,
+        "nm": "PRODLACTEO",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "20.00",
+        "discount": "",
+        "sku": "7506495013943"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "",
+      "iva_price": "51.04",
+      "iva_rate": "16.0%",
+      "ieps_price": "",
+      "discount_total": "81.00",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "1157.97",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "99",
+      "total_items": "40"
+    }
+  },
+  "gt_text": "BodegaAurrera\n\nNUEVA WAL MART DE MEXICO S DE RL DE CV\nNEXTENGO 78 STA. CRUZ ACAYUCAN 02770\nAZCAPOTZALCO MEX CDMX RFC. NWM9709244W4\nUNIDAD MONTEMORELOS\nAV. BOLIVAR NO. 1201 COL. BARRIO DEL\nMEXQUITO C.P. 67501 MONTEMORELOS N.L.\n\nREGIMEN FISCAL - 601\nGENERAL DE LEY PERSONAS MORALES\nVENTA EN LINEA 800 000 0022 OPCION 3\n\nTDA#1582 OP#00000327 TE# 003 TR# 01951\n7501003101/206 HERD ATU 1\n8 X $22.00 $ 176.00T\nRebaja 1X$16 $ -48.00\n7501199413997 PERSIL4.65 $ 141.00A\n0943310438​50 CEREAL $ 32.00T\nRebaja 1X$26 $ -6.00\n43052 LIMON AGRIO\n0.485 KGS A 35.00/KG $ 16.98T\n8076809587228 BAR C NIEV $ 10.00T\n40112 PLATANO CHIA\n1.320 KGS A 25.00/KG $ 33.00T\n31 BOLILLO\n5 X $1.90 $ 9.50T\n7501669897527 MENON BLOQ $ 103.00A\n7501020513295 QSO COTTAG $ 65.00T\n32265 PAPA MALLA $ 25.00T\n7501791667760 FLORETES C $ 32.00T\n40877 TOMAT HUAJE\n1.515 KGS A 15.00/KG $ 22.73T\n7502227340288 FIJ MAQUIL $ 64.99A\n46633 CEBOLLA BLAN\n0.570 KGS A 25.00/KG $ 14.25T\n4068359148251 KOL DLX 5\n2 X $65.01 $ 130.02A\n7501023126416 FIBRA SCOT $ 15.00A\n812049006406 BLUE BERRY $ 49.00T\n7501791670777 GV EVAPORA\n2 X $15.50 $ 31.00T\n8410344320023 SERP NEGRA\n2 X $27.00 $ 54.00T\n7506495020224 MEDIA CREM $ 15.00T\n7501079334018 HARINA TRI $ 15.00T\nRebaja 1X$13 $ -2.00\n608875001209 HEINZ MAYON $ 87.00T\nRebaja 1X$65 $ -22.00\n650240074295 ASEPXIA JB $ 22.00A\nRebaja 1X$19 $ -3.00\n04274324​0337 CHIPOTLE $ 22.50I\n7310820071​36 PONTO SARDI $ 33.00T\n7506495013943 PRODLACTEO $ 20.00T\n\nTOTAL $ 1,157.97\n\nBANAMEX $ 1,157.97\nCAMBIO $ 0.00\n\nUN MIL CIENTO CINCUENTA Y SIETE PESOS\n97/100 M.N.\n\nTARJETA: Mastercard\nCUENTA: **99 I\nIMPORTE: 1,157.97\nAUTORIZACION: 234039\nAFILIACION: 4638946\nAID: A0000000041010\nARQC: 76300CDAE542E472\n\nIVA 16.0% $ 318.97 $ 51.04\nIVA $ 51.04\n\nUSTED AHORRO $ 81.00\nARTICULOS VENDIDOS 40\n\nFU# zOuUfc Z//Lkz qKOvIF +z1wZ\nTC# 2222650516424097861275\n\nTS:080226140137\nComo te atendimos?\nwww.miopinionwmx.com\nNecesitas ayuda ahora?\n800 000 0022\n\nPRECIOS BAJOS TODOS LOS DIAS\nConsulta nuestro aviso de privacidad\nhttps://bit.ly/privacidadwm\n\n08/02/26 14:03"
+}

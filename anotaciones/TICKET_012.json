@@ -1,0 +1,60 @@
+{
+  "ticket_id": "TICKET_012",
+  "metadata": {
+    "image_file": "TICKET_012.jpg",
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escáner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "supermercado",
+    "receipt_condition": "regular",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iaín Garza García",
+    "annotation_date": "2026-04-13"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "COSTCO DE MEXICO S.A. DE C.V.",
+      "store_rfc": "CME-910715-UB9",
+      "store_address": "BLVD. SAN FERNANDO LA HERRADURA COL. MAGNOCENTRO NO. 4 HUIXQUILUCAN, C.P. 52760 EDO DE MEXICO",
+      "store_phone": "",
+      "store_branch": "722/6304 MONTERREY III CARRETERA NACIONAL KILOMETRO 268+500 NUMERO 6001 COL BOSQUES DE VALLE ALTO P. 64989, Monterrey, Nuevo Leon, MEXICO"
+    },
+    "receipt_info": {
+      "date": "22 de febrero de 2026",
+      "time": "14:45",
+      "receipt_number": "",
+      "folio_fiscal": "",
+      "cashier": "557280",
+      "terminal": ""
+    },
+    "menu": [
+      { "group_id": 1, "nm": "CIRUELAS", "cnt": "1", "unitprice": "", "price": "193.34", "discount": "", "sku": "7829" },
+      { "group_id": 2, "nm": "ACEITE OLIVA", "cnt": "1", "unitprice": "", "price": "377.48", "discount": "", "sku": "1249003" },
+      { "group_id": 3, "nm": "POLLO ROSTIZADO", "cnt": "1", "unitprice": "", "price": "121.71", "discount": "", "sku": "555491" },
+      { "group_id": 4, "nm": "ALMENDRAS REB 907G", "cnt": "1", "unitprice": "", "price": "172.88", "discount": "", "sku": "1948555" },
+      { "group_id": 5, "nm": "TERRA GRANOLA 1 KG", "cnt": "1", "unitprice": "", "price": "234.26", "discount": "", "sku": "675806" },
+      { "group_id": 6, "nm": "ALMENDRAS REB 907G", "cnt": "1", "unitprice": "", "price": "172.88", "discount": "", "sku": "1948555" },
+      { "group_id": 7, "nm": "NUEZ CASTILLA 907G", "cnt": "1", "unitprice": "", "price": "254.72", "discount": "", "sku": "36285" },
+      { "group_id": 8, "nm": "DATILES ORG 907 G", "cnt": "1", "unitprice": "", "price": "142.19", "discount": "", "sku": "1146104" },
+      { "group_id": 9, "nm": "CALCETINES P/DAMA", "cnt": "1", "unitprice": "", "price": "254.71", "discount": "", "sku": "1227349" },
+      { "group_id": 10, "nm": "TOFU 3/396G", "cnt": "1", "unitprice": "", "price": "183.11", "discount": "", "sku": "666727" }
+    ],
+    "sub_total": {
+      "subtotal_price": "2107.28",
+      "iva_price": "",
+      "iva_rate": "16.00%",
+      "ieps_price": "",
+      "discount_total": "47.29",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "2059.99",
+      "payment_method": "DEBITO",
+      "cash_given": "",
+      "change": "",
+      "card_last_digits": "7883",
+      "total_items": "10"
+    }
+  },
+  "gt_text": "COSTCO DE MEXICO S.A. DE C.V.\nBLVD. SAN FERNANDO LA HERRADURA\nCOL. MAGNOCENTRO NO. 4\nHUIXQUILUCAN, C.P. 52760 EDO DE MEXICO\nRFC. CME-910715-UB9\nSUCURSAL: 722/6304 MONTERREY III\nCARRETERA NACIONAL KILOMETRO 268+500\nNUMERO 6001\nCOL BOSQUES DE VALLE ALTO\nP. 64989, Monterrey, Nuevo Leon, MEXICO\n22 de febrero de 2026\nPAGO EN UNA SOLA EXHIBICION\nMEMBRESIA 000090021741\n\n2 u\nArticulos Descripcion del Carro PRECIO\n*78290033KS CIRUELAS $193.34\n55491301NEE ACEITE OLIVA $371.78\n5549856 ROSARIO 31 $172.88\n94880651ERRAZAS ROJA 907G $122.26\n6978285 ALMENDRAS ROLA 907G $234.88\n362461040 NUEZ CASTILLA 907G $254.72\n119261 CALCES ORG 907 G $245.19\n11427349 $184.72\n126737 $181.11\n6667 PINES P/DAMA 3/3996 $126.73\n\nSub-total 2,107.28\nDescuento 47.29-\nTotal 2,059.99\n\nPago:\nSaldo REEM TCCOSTCO $1,769.99\nREEMBOLSO $1,769.99\nTarje TCCOSTCO : $$\nAuto: 67887945 **** 7883\nDEBITO\nNuevo REEM TCCOSTCO\n$ 290.00\nTarjeta: ... 0310\nAuto: 001537 TICKET: 2503\nMensualidades: 01\nPlan NORMAL\n\nTOTAL ITEMS DEBAJO DEL CARRO = 10\nCAJERO: 557280\nARTICULOS: CINCUENTA Y NUEVE\nDOS MIL CINCUENTA Y NUEVE PESOS\n99/100 M.N.\n\nPRE-ESCANEADO\n\n02/22/2026 14:45"
+}

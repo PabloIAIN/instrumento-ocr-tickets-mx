@@ -1,0 +1,86 @@
+{
+  "ticket_id": "TICKET_035",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_035.jpg",
+    "receipt_type": "otro",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "Deliregio Alimentos, S.A.",
+      "store_rfc": "DAL980101KZA",
+      "store_address": "Capitan Alonso de Leon 805 Col. Zaragoza Montemorelos, N.L.",
+      "store_phone": "81.4528.0456",
+      "store_branch": "SUCURSAL MONTEMORELOS"
+    },
+    "receipt_info": {
+      "date": "23/11/2025",
+      "time": "04:58 p.m.",
+      "receipt_number": "692-200114243",
+      "folio_fiscal": "",
+      "cashier": "Nora Elia Moreno de la Fue",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Queso Panela Suizo Chilchota (Kg)",
+        "cnt": "0.665",
+        "unitprice": "126.50",
+        "price": "84.12",
+        "discount": "",
+        "sku": "0078"
+      },
+      {
+        "group_id": 2,
+        "nm": "Queso menonita de Chihuahua Chester Kg",
+        "cnt": "0.55",
+        "unitprice": "180.50",
+        "price": "99.28",
+        "discount": "",
+        "sku": "1390"
+      },
+      {
+        "group_id": 3,
+        "nm": "Aguacate Montemorelos kg",
+        "cnt": "0.558",
+        "unitprice": "48.90",
+        "price": "27.29",
+        "discount": "",
+        "sku": "13101"
+      },
+      {
+        "group_id": 4,
+        "nm": "Cilantro Kg",
+        "cnt": "0.096",
+        "unitprice": "80.50",
+        "price": "7.73",
+        "discount": "",
+        "sku": "914"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "218.41",
+      "iva_price": "0.00",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "218.41",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "",
+      "total_items": "4"
+    }
+  },
+  "gt_text": "KESOS Y KOSAS\nLAS MAS DELICIOSAS\n\nDeliregio Alimentos, S.A.\n\nSUCURSAL MONTEMORELOS\nCapitan Alonso de Leon 805\nCol. Zaragoza Montemorelos, N.L.\nRFC:DAL980101KZA\n\nT 692-200114243 C Nora Elia Moreno de la Fue\nProducto Cantidad Precio Total\n\nQueso Panela Suizo Chilchota (Kg)\n0078 0.665 126.50 84.12\nQueso menonita de Chihuahua Chester Kg\n1390 0.55 180.50 99.28\nAguacate Montemorelos kg\n13101 0.558 48.90 27.29\nCilantro Kg\n914 0.096 80.50 7.73\n\nSubtotal: 218.41\nIVA Incluido: 0.00\nTotal 218.41\nTarjeta: 218.41\n\nCambio: 0.00\n\n!LAS MEJORES MARCAS SIN TANTO ROLLO!\n\nEstimable clientela, le recordamos que debera\nsolicitar su Factura electronica, unicamente el\ndia que realice su compra.\n!Por su comprension GRACIAS!\n\n!HAZ TUS PEDIDOS AL 81.4528.0456!\n23/11/2025 04:58 p.m.\n\n692200114243"
+}

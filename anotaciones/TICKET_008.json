@@ -1,0 +1,86 @@
+{
+  "ticket_id": "TICKET_008",
+  "metadata": {
+    "image_file": "TICKET_008.jpg",
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escáner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "supermercado",
+    "receipt_condition": "buena",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iaín Garza García",
+    "annotation_date": "2026-04-13"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "NUEVA WAL MART DE MEXICO S DE RL DE CV",
+      "store_rfc": "NWM9709244W4",
+      "store_address": "NEXTENGO 78 STA. CRUZ ACAYUCAN 02770 AZCAPOTZALCO MEX CDMX",
+      "store_phone": "800 000 0022",
+      "store_branch": "UNIDAD MONTEMORELOS AV. BOLIVAR NO. 1201 COL. BARRIO DEL MEXQUITO C.P. 67501 MONTEMORELOS N.L."
+    },
+    "receipt_info": {
+      "date": "08/02/26",
+      "time": "14:01",
+      "receipt_number": "TR# 01950",
+      "folio_fiscal": "",
+      "cashier": "",
+      "terminal": "TE# 003"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "GV MIN",
+        "cnt": "2",
+        "unitprice": "23.50",
+        "price": "47.00",
+        "discount": "",
+        "sku": "7501791667951"
+      },
+      {
+        "group_id": 2,
+        "nm": "7501071120411 1",
+        "cnt": "1",
+        "unitprice": "39.00",
+        "price": "39.00",
+        "discount": "",
+        "sku": "7501071120411"
+      },
+      {
+        "group_id": 3,
+        "nm": "OCEAN SPRA",
+        "cnt": "1",
+        "unitprice": "38.00",
+        "price": "38.00",
+        "discount": "4.00",
+        "sku": "03120045456"
+      },
+      {
+        "group_id": 4,
+        "nm": "JUMEX UVA",
+        "cnt": "2",
+        "unitprice": "30.00",
+        "price": "60.00",
+        "discount": "10.00",
+        "sku": "7501013105506"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "",
+      "iva_price": "11.86",
+      "iva_rate": "16.0%",
+      "ieps_price": "",
+      "discount_total": "14.00",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "170.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "83",
+      "total_items": "6"
+    }
+  },
+  "gt_text": "BodegaAurrera\n\nNUEVA WAL MART DE MEXICO S DE RL DE CV\nNEXTENGO 78 STA. CRUZ ACAYUCAN 02770\nAZCAPOTZALCO MEX CDMX RFC. NWM9709244W4\nUNIDAD MONTEMORELOS\nAV. BOLIVAR NO. 1201 COL. BARRIO DEL\nMEXQUITO C.P. 67501 MONTEMORELOS N.L.\n\nREGIMEN FISCAL - 601\nGENERAL DE LEY PERSONAS MORALES\nVENTA EN LINEA 800 000 0022 OPCION 3\n\nTDA#1582 OP#00000327 TE# 003 TR# 01950\n7501791667951 GV MIN\n2 X $23.50 $ 47.00A\n7501071120411 1\n$ 39.00A\n03120045456 OCEAN SPRA $ 38.00T\nRebaja 1X$34 $ -4.00\n7501013105506 JUMEX UVA\n2 X $30.00 $ 60.00T\nRebaja 1X$25 $ -10.00\n\nTOTAL $ 170.00\n\nBANAMEX $ 170.00\nCAMBIO $ 0.00\n\nCIENTO SETENTA PESOS 00/100 M.N.\n\nTARJETA: VISA CREDITO\nCUENTA: **83 I\nIMPORTE: 170.00\nAUTORIZACION: 572639\nAFILIACION: 4638946\nAID: A000000041010\nARQC: 1BB0B02111 78639\n\nIVA 16.0% $ 74.14 $ 11.86\nIVA $ 11.86\n\nUSTED AHORRO $ 14.00\nARTICULOS VENDIDOS 6\n\nFU# hXkRF7 EtKkPO VjMnG9 HQdQL\nTC# 2462705164240948412​45\n\nTS:080226140029\nComo te atendimos?\nwww.miopinionwmx.com\nNecesitas ayuda ahora?\n800 000 0022\n\nPRECIOS BAJOS TODOS LOS DIAS\nConsulta nuestro aviso de privacidad\nhttps://bit.ly/privacidadwm\n\n08/02/26 14:01"
+}

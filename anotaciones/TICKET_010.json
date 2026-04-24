@@ -1,0 +1,95 @@
+{
+  "ticket_id": "TICKET_010",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_010.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "NUEVA WAL MART DE MEXICO S DE RL DE CV",
+      "store_rfc": "NWM9709244W4",
+      "store_address": "NEXTENGO 78 STA. CRUZ ACAYUCAN 02770 AZCAPOTZALCO MEX CDMX",
+      "store_phone": "800 000 0022",
+      "store_branch": "UNIDAD MONTEMORELOS AV. BOLIVAR NO. 1201 COL. BARRIO DEL MEXQUITO C.P. 67501 MONTEMORELOS N.L."
+    },
+    "receipt_info": {
+      "date": "18/01/26",
+      "time": "16:27",
+      "receipt_number": "TR# 01505",
+      "folio_fiscal": "",
+      "cashier": "",
+      "terminal": "TE# 006"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "ALP OGRASA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "52.00",
+        "discount": "3.00",
+        "sku": "7501055914579"
+      },
+      {
+        "group_id": 2,
+        "nm": "PLATANO CHIA",
+        "cnt": "0.950",
+        "unitprice": "25.00",
+        "price": "23.75",
+        "discount": "",
+        "sku": "40112"
+      },
+      {
+        "group_id": 3,
+        "nm": "FRUCTIS HF",
+        "cnt": "2",
+        "unitprice": "99.00",
+        "price": "198.00",
+        "discount": "68.00",
+        "sku": "7509552796216"
+      },
+      {
+        "group_id": 4,
+        "nm": "DOVE STICK",
+        "cnt": "2",
+        "unitprice": "94.00",
+        "price": "188.00",
+        "discount": "58.00",
+        "sku": "75082420"
+      },
+      {
+        "group_id": 5,
+        "nm": "ARBOL V GE",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "22.00",
+        "discount": "",
+        "sku": "7502281300174"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "",
+      "iva_price": "38.91",
+      "iva_rate": "16.0%",
+      "ieps_price": "",
+      "discount_total": "129.00",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "354.75",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "23",
+      "total_items": "7"
+    }
+  },
+  "gt_text": "BodegaAurrera\n\nNUEVA WAL MART DE MEXICO S DE RL DE CV\nNEXTENGO 78 STA. CRUZ ACAYUCAN 02770\nAZCAPOTZALCO MEX CDMX RFC. NWM9709244W4\nUNIDAD MONTEMORELOS\nAV. BOLIVAR NO. 1201 COL. BARRIO DEL\nMEXQUITO C.P. 67501 MONTEMORELOS N.L.\n\nREGIMEN FISCAL - 601\nGENERAL DE LEY PERSONAS MORALES\nVENTA EN LINEA 800 000 0022 OPCION 3\n\nTDA#1582 OP#00000385 TE# 006 TR# 01505\n7501055914579 ALP OGRASA $ 52.00T\nRebaja 1X$... $ -3.00\n40112 PLATANO CHIA\n0.950 KGS A 25.00/KG $ 23.75T\n7509552796216 FRUCTIS HF\n2 X $99.00 $ 198.00A\nCOMBINA 2X$130 $ -68.00\n75082420 DOVE STICK\n2 X $94.00 $ 188.00A\nCOMBINA 2X$130 $ -58.00\n7502281300174 ARBOL V GE $ 22.00A\n\nTOTAL $ 354.75\n\nDEBITO PROSA $ 354.75\nCAMBIO $ 0.00\n\nTRESCIENTOS CINCUENTA Y CUATRO PESOS 7\n5/100 M.N.\n\nTARJETA: DEBITO CARNET\nCUENTA: **23 I\nIMPORTE: 354.75\nAUTORIZACION: 850616\nAFILIACION: 4638946\nAID: A0000000041010\nARQC: C6526E1297FBD889\n\nIVA 16.0% $ 243.09 $ 38.91\nIVA $ 38.91\n\nUSTED AHORRO $ 129.00\nARTICULOS VENDIDOS 7\n\nFU# 0t9s4w BZU+fI PR9I0f fL4gS\nTC# 2190148618684319​53601\n\nTS:180126162616\nComo te atendimos?\nwww.miopinionwmx.com\nNecesitas ayuda ahora?\n800 000 0022\n\nPRECIOS BAJOS TODOS LOS DIAS\nConsulta nuestro aviso de privacidad\nhttps://bit.ly/privacidadwm\n\n18/01/26 16:27"
+}

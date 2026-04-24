@@ -1,0 +1,86 @@
+{
+  "ticket_id": "TICKET_030",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_030.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "MERCO MONTEMORELOS",
+      "store_rfc": "OME-810921-7S7",
+      "store_address": "HIDALGO 339 MONCLOVA CENTRO MONCLOVA COAH 25700",
+      "store_phone": "",
+      "store_branch": "Montemorelos Nuevo Leon"
+    },
+    "receipt_info": {
+      "date": "12/02/2026",
+      "time": "21:30",
+      "receipt_number": "#E1405446",
+      "folio_fiscal": "",
+      "cashier": "CONSUELO FLORES",
+      "terminal": "TERM#05 522"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "PAN 15 GRANOS Y SEMILLAS",
+        "cnt": "1",
+        "unitprice": "53.90",
+        "price": "53.90",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "PALETAS DE SABOR LAS SEVI",
+        "cnt": "4",
+        "unitprice": "17.99",
+        "price": "71.96",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 3,
+        "nm": "PAQUETE 6 DONAS DECORAC",
+        "cnt": "1",
+        "unitprice": "54.90",
+        "price": "54.90",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 4,
+        "nm": "FRESA CANASTILLA PIEZA",
+        "cnt": "2",
+        "unitprice": "59.99",
+        "price": "119.98",
+        "discount": "",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "300.74",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "300.74",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "0310",
+      "total_items": "4"
+    }
+  },
+  "gt_text": "merco\n\nHIDALGO 339 MONCLOVA CENTRO\nMONCLOVA COAH 25700 OME-810921-7S7\nMERCO MONTEMORELOS\nMontemorelos\nNuevo Leon\n12/02/2026 21:30 #E1405446 TERM#05 522\nCANT DESCRIPCION TOTAL\n1 PAN 15 GRANOS Y SEMILLAS 53.90\n4 PALETAS DE SABOR LAS SEVI 71.96\n1 PAQUETE 6 DONAS DECORAC 54.90\n2 FRESA CANASTILLA PIEZA 119.98\nTOTAL 300.74\nAFIRME 300.74\nTC CAMBIO $ 0.00\n(* TRESCIENTOS PESOS 74/100 M.N. *)\n\n\" SOMOS FELICES SIRVIENDO \"\nFUI ATENDIDO POR CONSUELO FLORES\nME COBRARON 3 ARTICULOS\n\n* Usted Ahorro $51.19\n\nCompra en linea:\nadomicilio.merco.mx\nEscanea y enterate de los Preciazos\n\nAFIRME\n9048513\nVENTA\nCUENTA NO.: XXXX XXXX XXXX 0310\nNO. AUTORIZACION CHIP: 001535\nTOTAL IMPORTE DE VENTA M.N.: 300.74\nARQC: FEE1C547EEF03E6A\nAID: A0000000031010\nREFERENCIA: 522005596654\nAUTORIZADO MEDIANTE FIRMA ELECTRONICA"
+}

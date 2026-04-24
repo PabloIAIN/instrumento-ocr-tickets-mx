@@ -1,0 +1,86 @@
+{
+  "ticket_id": "TICKET_029",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_029.jpg",
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "MAHEDA ALIMENTOS",
+      "store_rfc": "MAL1905039E0",
+      "store_address": "Manuel Doblado y simon Bolivar 12 Montemorelos ,Nuevo Leon 67530",
+      "store_phone": "826-263-8298",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "06/02/2026",
+      "time": "5:28:11 PM",
+      "receipt_number": "1051212",
+      "folio_fiscal": "",
+      "cashier": "Super Administrador",
+      "terminal": "Caja 4 Puerta Nueva"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Maruchan Sabor Res",
+        "cnt": "1.0",
+        "unitprice": "19.00",
+        "price": "19.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "Maruchan Sabor A Pollo",
+        "cnt": "1.0",
+        "unitprice": "21.00",
+        "price": "21.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 3,
+        "nm": "chaetos bolzaza",
+        "cnt": "1.0",
+        "unitprice": "28.00",
+        "price": "28.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 4,
+        "nm": "Topitos queso 200gr",
+        "cnt": "1.0",
+        "unitprice": "26.00",
+        "price": "26.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "94.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "94.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "200.00",
+      "change": "106.00",
+      "card_last_digits": "",
+      "total_items": "4"
+    }
+  },
+  "gt_text": "MAHEDA ALIMENTOS\nMAL1905039E0\nManuel Doblado y simon Bolivar 12\nMontemorelos ,Nuevo Leon\n67530\njm.maheda@gmail.com\n826-263-8298\n\nNo. TICKET: 1051212\nFECHA: 06/02/2026\nHORA: 5:28:11 PM\n\nCANT PCIO U. %DESC IMPORTE\n\nMaruchan Sabor Res\n1.0 19.00 0.00 19.00\n\nMaruchan Sabor A Pollo\n1.0 21.00 0.00 21.00\n\nchaetos bolzaza\n1.0 28.00 0.00 28.00\n\nTopitos queso 200gr\n1.0 26.00 0.00 26.00\n\nTOTAL: 94.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 200.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 0.00\nCREDITO: 0.00\nCAMBIO: 106.00\n\nCAJA\nCaja 4 Puerta Nueva\n\nCLIENTE\nPublico en General\n\nCAJERO\nSuper Administrador\n\nFACEBOOK.COM/MAHEDAALIMENTOS\n\nGRACIAS POR TU COMPRA"
+}

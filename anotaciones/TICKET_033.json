@@ -1,0 +1,95 @@
+{
+  "ticket_id": "TICKET_033",
+  "metadata": {
+    "image_file": "TICKET_033.jpg",
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escáner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "restaurante",
+    "receipt_condition": "buena",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iaín Garza García",
+    "annotation_date": "2026-04-13"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "Pequeno Caesarmex SAPI de CV",
+      "store_rfc": "PCA081027-2Y0",
+      "store_address": "Av. Simon Bolivar #1201, Barrio Mexiquito, Montemorelos, N.L.",
+      "store_phone": "",
+      "store_branch": "Suc. Montemorelos ID de tienda 04120-00069"
+    },
+    "receipt_info": {
+      "date": "Feb 8, 2026",
+      "time": "05:06pm",
+      "receipt_number": "1069",
+      "folio_fiscal": "",
+      "cashier": "Claudia Elizabeth G.",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Classic Queso",
+        "cnt": "1",
+        "unitprice": "89.00",
+        "price": "89.00",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "Classic Queso",
+        "cnt": "1",
+        "unitprice": "89.00",
+        "price": "89.00",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 3,
+        "nm": "Classic Queso",
+        "cnt": "1",
+        "unitprice": "89.00",
+        "price": "89.00",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 4,
+        "nm": "Classic Queso",
+        "cnt": "1",
+        "unitprice": "89.00",
+        "price": "89.00",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 5,
+        "nm": "Classic Queso",
+        "cnt": "1",
+        "unitprice": "89.00",
+        "price": "89.00",
+        "discount": "",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "383.62",
+      "iva_price": "61.38",
+      "iva_rate": "16%",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "445.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "500.00",
+      "change": "55.00",
+      "card_last_digits": "",
+      "total_items": "5"
+    }
+  },
+  "gt_text": "Pequeno Caesarmex SAPI de CV\nMontemorelos, NL\nID de tienda 04120-00069\nTelefono\n\nPCA081027-2Y0|Suc. Montemorelos\nAv. Simon Bolivar #1201, Barrio Mexiquito,\nMontemorelos, N.L.\nMATRIZ: AV. FUNDADORES 4001 P7 INT 706, COL. DEL PASEO\nRESIDENCIAL 7 SECTOR, CP 64909, MONTERREY, N.L.\n\nOrden #1069\n\nDom, Feb 8, 2026 05:06pm\nSu cajero del dia de hoy es Claudia Elizabeth G.\n\nVENTA\n\nArticulo Precio\nClassic Queso $89.00\nClassic Queso $89.00\nClassic Queso $89.00\nClassic Queso $89.00\nClassic Queso $89.00\n\nConteo de Art 5\nSubtotal Gravable $383.62\n\nVentas Imp. $61.38\n\nTotal $445.00\nEfectivo $500.00\nCambio -$55.00\n\nFACTURA DISPONIBLE SOLO HASTA EL ULTIMO DIA DEL MES\nOPCIONES PARA FACTURAR:\n*Solicita tu factura en caja\n*ingresa a: littlecaesars.libellun.con.mx\nTICKET NO FACTURADO DENTRO DEL MES SE CONSIDERA\nVENTA AL PUBLICO EN GENERAL"
+}

@@ -1,0 +1,59 @@
+{
+  "ticket_id": "TICKET_015",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_015.jpg",
+    "receipt_type": "otro",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "FERRETERIA Y PLAFONES ROGA",
+      "store_rfc": "ROSJ740917T15",
+      "store_address": "AV. LIBERTAD ESQUINA CON ALARCON MONTEMORELOS ,NUEVO LEON 67510",
+      "store_phone": "8261491973",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "11/02/2026",
+      "time": "12:40:13 PM",
+      "receipt_number": "69354",
+      "folio_fiscal": "",
+      "cashier": "",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "SILICON BANOS / COCINAS BLANCO 85",
+        "cnt": "1.0",
+        "unitprice": "45.00",
+        "price": "45.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "45.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "0.00",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "45.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "",
+      "total_items": "1"
+    }
+  },
+  "gt_text": "FERRETERIA Y PLAFONES ROGA\nROSJ740917T15\nAV. LIBERTAD ESQUINA CON ALARCON\nMONTEMORELOS ,NUEVO LEON\n67510\nferreteria.roga@hotmail.com\n8261491973\n\nNo. TICKET: 69354\nFECHA: 11/02/2026\nHORA: 12:40:13 PM\n\nCANT PCIO U. %DESC IMPOR\n\nSILICON BANOS / COCINAS BLANCO 85\n1.0 45.00 0.00 45.00\n\nDESCUENTO: 0.00\nTOTAL: 45.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 0.00\nCHEQUE: 0.00\nTRANSFERENCIA: 0.00\nTARJETA 45.00\nCREDITO: 0.00\nCAMBIO: 0.00\n\nCLIENTE\nPublico en General\n\nwww.sicar.mx"
+}

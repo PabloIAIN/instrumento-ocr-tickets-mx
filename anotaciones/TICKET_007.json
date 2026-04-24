@@ -1,0 +1,77 @@
+{
+  "ticket_id": "TICKET_007",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_007.jpg",
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "ALIMENTOS INTEGRONATURALES, S",
+      "store_rfc": "AIN8002073EA",
+      "store_address": "INT UNIVERSIDAD DE MONTEMOREL MONTEMORELOS,NUEVO LEON 67510",
+      "store_phone": "826 263 2142",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "12/10/2025",
+      "time": "10:30:26 AM",
+      "receipt_number": "727272",
+      "folio_fiscal": "",
+      "cashier": "Raquel de Ochoa",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Jumex Ami Manzana 591ml",
+        "cnt": "1.0",
+        "unitprice": "20.00",
+        "price": "20.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "Pan Salado",
+        "cnt": "1.0",
+        "unitprice": "15.00",
+        "price": "15.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 3,
+        "nm": "Pan Especial",
+        "cnt": "1.0",
+        "unitprice": "15.00",
+        "price": "15.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "50.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "50.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "50.00",
+      "change": "0.00",
+      "card_last_digits": "",
+      "total_items": "3"
+    }
+  },
+  "gt_text": "ALIMENTOS INTEGRONATURALES, S\nAIN8002073EA\nINT UNIVERSIDAD DE MONTEMOREL\nMONTEMORELOS,NUEVO LEON\n67510\nsoymartcfdi@colpac.com.mx\n826 263 2142\n\nNo. TICKET: 727272\nFECHA: 12/10/2025\nHORA: 10:30:26 AM\n\nCANT PCIO U. %DESCIMPORTE\n\nJumex Ami Manzana 591ml\n1.0 20.00 0.00 20.00\n\nPan Salado\n1.0 15.00 0.00 15.00\n\nPan Especial\n1.0 15.00 0.00 15.00\n\nTOTAL: 50.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 50.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 0.00\nCREDITO: 0.00\nCAMBIO: 0.00\n\nCAJA\nCaja Raquel de Ochoa\nCLIENTE\nPublico en General\nCAJERO\nRaquel de Ochoa\n\nGracias por su compra\nwww.colpac.com.mx"
+}

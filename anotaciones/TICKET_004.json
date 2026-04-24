@@ -1,0 +1,59 @@
+{
+  "ticket_id": "TICKET_004",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_004.jpg"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "ALIMENTOS INTEGRONATURALES, S",
+      "store_rfc": "AIN8002073EA",
+      "store_address": "INT UNIVERSIDAD DE MONTEMOREL MONTEMORELOS,NUEVO LEON 67510",
+      "store_phone": "826 263 2142",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "28/01/2026",
+      "time": "3:14:46 PM",
+      "receipt_number": "743708",
+      "folio_fiscal": "",
+      "cashier": "Raquel de Ochoa",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Fuze Tea Te Verde Limon 600ml",
+        "cnt": "1.0",
+        "unitprice": "24.00",
+        "price": "24.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "24.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "24.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "",
+      "total_items": "1"
+    }
+  },
+  "gt_text": "ALIMENTOS INTEGRONATURALES, S\nAIN8002073EA\nINT UNIVERSIDAD DE MONTEMOREL\nMONTEMORELOS,NUEVO LEON\n67510\nsoymartcfdi@colpac.com.mx\n826 263 2142\n\nNo. TICKET: 743708\nFECHA: 28/01/2026\nHORA: 3:14:46 PM\n\nCANT PCIO U. %DESCIMPORTE\n\nFuze Tea Te Verde Limon 600ml\n1.0 24.00 0.00 24.00\n\nTOTAL: 24.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 0.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 24.00\nCREDITO: 0.00\nCAMBIO: 0.00\n\nCAJA\nCaja Raquel de Ochoa\nCLIENTE\nPublico en General\nCAJERO\nRaquel de Ochoa\n\nGracias por su compra\nwww.colpac.com.mx"
+}

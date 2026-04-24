@@ -1,0 +1,139 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Esquema de Anotación de Tickets de Compra Mexicanos",
+  "description": "Formato de ground truth basado en CORD (Consolidated Receipt Dataset) con extensiones para tickets mexicanos. Los campos usan identificadores técnicos en inglés siguiendo el estándar internacional.",
+  "type": "object",
+  "required": ["ticket_id", "metadata", "gt_parse", "gt_text"],
+  "properties": {
+    "ticket_id": {
+      "type": "string",
+      "description": "Identificador único del ticket. Formato: TICKET_XXX",
+      "pattern": "^TICKET_[0-9]{3}$"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Información sobre la captura y el ticket físico",
+      "required": ["image_file", "capture_date", "capture_device", "image_resolution_dpi", "receipt_type", "receipt_condition"],
+      "properties": {
+        "image_file": {
+          "type": "string",
+          "description": "Nombre del archivo de imagen asociado"
+        },
+        "capture_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Fecha de captura de la imagen (ISO 8601)"
+        },
+        "capture_device": {
+          "type": "string",
+          "description": "Dispositivo usado para digitalizar"
+        },
+        "image_resolution_dpi": {
+          "type": "integer",
+          "minimum": 300,
+          "description": "Resolución mínima de captura en DPI"
+        },
+        "receipt_type": {
+          "type": "string",
+          "enum": ["supermercado", "conveniencia", "restaurante", "farmacia", "departamental", "gasolinera", "cine", "otro"],
+          "description": "Tipo de establecimiento comercial"
+        },
+        "receipt_condition": {
+          "type": "string",
+          "enum": ["buena", "regular", "mala"],
+          "description": "Condición visual del ticket: buena=legible, regular=parcialmente degradado, mala=muy degradado"
+        },
+        "receipt_print_type": {
+          "type": "string",
+          "enum": ["termico", "tinta", "laser"],
+          "description": "Tipo de impresión del ticket"
+        },
+        "annotator": {
+          "type": "string",
+          "description": "Nombre del anotador"
+        },
+        "annotation_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Fecha de anotación"
+        }
+      }
+    },
+    "gt_parse": {
+      "type": "object",
+      "description": "Anotación estructurada por campos semánticos (estilo CORD gt_parse)",
+      "required": ["store_info", "receipt_info", "menu", "sub_total", "total"],
+      "properties": {
+        "store_info": {
+          "type": "object",
+          "description": "Información del establecimiento",
+          "properties": {
+            "store_name": { "type": "string", "description": "Nombre o razón social" },
+            "store_rfc": { "type": "string", "description": "RFC del establecimiento (campo mexicano)" },
+            "store_address": { "type": "string", "description": "Dirección impresa en el ticket" },
+            "store_phone": { "type": "string", "description": "Teléfono si aparece" },
+            "store_branch": { "type": "string", "description": "Nombre de sucursal si aplica" }
+          }
+        },
+        "receipt_info": {
+          "type": "object",
+          "description": "Metadatos del ticket impresos en él",
+          "properties": {
+            "date": { "type": "string", "description": "Fecha impresa en el ticket (tal como aparece)" },
+            "time": { "type": "string", "description": "Hora impresa en el ticket" },
+            "receipt_number": { "type": "string", "description": "Número de ticket/folio" },
+            "folio_fiscal": { "type": "string", "description": "Folio fiscal SAT si aplica (campo mexicano)" },
+            "cashier": { "type": "string", "description": "Nombre/ID del cajero" },
+            "terminal": { "type": "string", "description": "Número de terminal/caja" }
+          }
+        },
+        "menu": {
+          "type": "array",
+          "description": "Lista de productos/artículos. Cada elemento es un line item",
+          "items": {
+            "type": "object",
+            "required": ["nm", "price"],
+            "properties": {
+              "group_id": { "type": "integer", "description": "ID para agrupar líneas relacionadas (ej: descuento ligado a producto)" },
+              "nm": { "type": "string", "description": "Nombre del producto tal como aparece" },
+              "cnt": { "type": "string", "description": "Cantidad" },
+              "unitprice": { "type": "string", "description": "Precio unitario" },
+              "price": { "type": "string", "description": "Precio total de la línea (cantidad × unitario)" },
+              "discount": { "type": "string", "description": "Descuento aplicado si existe" },
+              "sku": { "type": "string", "description": "Código de barras o SKU si aparece" }
+            }
+          }
+        },
+        "sub_total": {
+          "type": "object",
+          "description": "Subtotales e impuestos",
+          "properties": {
+            "subtotal_price": { "type": "string", "description": "Subtotal antes de impuestos" },
+            "iva_price": { "type": "string", "description": "IVA (16% estándar en México)" },
+            "iva_rate": { "type": "string", "description": "Tasa de IVA aplicada (ej: '16%')" },
+            "ieps_price": { "type": "string", "description": "IEPS si aplica (campo mexicano)" },
+            "discount_total": { "type": "string", "description": "Total de descuentos" },
+            "other_tax": { "type": "string", "description": "Otros impuestos o cargos" }
+          }
+        },
+        "total": {
+          "type": "object",
+          "description": "Total y método de pago",
+          "required": ["total_price"],
+          "properties": {
+            "total_price": { "type": "string", "description": "Total final a pagar" },
+            "payment_method": { "type": "string", "description": "Método de pago (EFECTIVO, TARJETA, etc.)" },
+            "cash_given": { "type": "string", "description": "Efectivo recibido" },
+            "change": { "type": "string", "description": "Cambio devuelto" },
+            "card_last_digits": { "type": "string", "description": "Últimos 4 dígitos de tarjeta si aplica" },
+            "total_items": { "type": "string", "description": "Número total de artículos" }
+          }
+        }
+      }
+    },
+    "gt_text": {
+      "type": "string",
+      "description": "Transcripción COMPLETA del ticket línea por línea, exactamente como aparece impreso. Preservar mayúsculas, espacios, abreviaturas y caracteres especiales. Cada línea separada por \\n. Esta es la referencia para calcular CER y WER."
+    }
+  }
+}

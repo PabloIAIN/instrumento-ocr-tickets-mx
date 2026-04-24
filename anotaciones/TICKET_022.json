@@ -1,0 +1,68 @@
+{
+  "ticket_id": "TICKET_022",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_022.jpg",
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "MAHEDA ALIMENTOS",
+      "store_rfc": "MAL1905039E0",
+      "store_address": "Manuel Doblado y simon Bolivar 12 Montemorelos ,Nuevo Leon 67530",
+      "store_phone": "826-263-8298",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "04/02/2026",
+      "time": "6:56:37 PM",
+      "receipt_number": "1050039",
+      "folio_fiscal": "",
+      "cashier": "Super Administrador",
+      "terminal": "Caja 4 Puerta Nueva"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Barra Integral Bandeyras",
+        "cnt": "1.0",
+        "unitprice": "65.00",
+        "price": "65.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "La Abuelita Tortillas de Harina",
+        "cnt": "1.0",
+        "unitprice": "48.00",
+        "price": "48.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "113.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "113.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "",
+      "total_items": "2"
+    }
+  },
+  "gt_text": "MAHEDA ALIMENTOS\nMAL1905039E0\nManuel Doblado y simon Bolivar 12\nMontemorelos ,Nuevo Leon\n67530\njm.maheda@gmail.com\n826-263-8298\n\nNo. TICKET: 1050039\nFECHA: 04/02/2026\nHORA: 6:56:37 PM\n\nCANT PCIO U. %DESC IMPORTE\n\nBarra Integral Bandeyras\n1.0 65.00 0.00 65.00\n\nLa Abuelita Tortillas de Harina\n1.0 48.00 0.00 48.00\n\nTOTAL: 113.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 0.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 113.00\nCREDITO: 0.00\nCAMBIO: 0.00\n\nCAJA\nCaja 4 Puerta Nueva\n\nCLIENTE\nPublico en General\n\nCAJERO\nSuper Administrador\n\nFACEBOOK.COM/MAHEDAALIMENTOS\n\nGRACIAS POR TU COMPRA"
+}

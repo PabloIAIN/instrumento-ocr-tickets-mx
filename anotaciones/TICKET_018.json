@@ -1,0 +1,82 @@
+{
+  "ticket_id": "TICKET_018",
+  "metadata": {
+    "image_file": "TICKET_018.jpg",
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escáner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "supermercado",
+    "receipt_condition": "regular",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iaín Garza García",
+    "annotation_date": "2026-04-13"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "LA MISION SUPERMERCADOS",
+      "store_rfc": "MSU940322LJ4",
+      "store_address": "Diaz Ordaz 901 Centro LINARES",
+      "store_phone": "8251640007",
+      "store_branch": "MONTEMORELOS"
+    },
+    "receipt_info": {
+      "date": "2/13/2026",
+      "time": "03:03:51 p.m.",
+      "receipt_number": "20260213128​8",
+      "folio_fiscal": "",
+      "cashier": "JESSICA YESENIA PENA GONZALEZ",
+      "terminal": ""
+    },
+    "menu": [
+      { "group_id": 1, "nm": "PEDRIEL R", "cnt": "1", "unitprice": "", "price": "30.40", "discount": "", "sku": "7501" },
+      { "group_id": 2, "nm": "JUMEX BEBI", "cnt": "1", "unitprice": "", "price": "35.30", "discount": "", "sku": "" },
+      { "group_id": 3, "nm": "ALPURA", "cnt": "1", "unitprice": "", "price": "29.90", "discount": "", "sku": "" },
+      { "group_id": 4, "nm": "CEBOLIN P3", "cnt": "1", "unitprice": "", "price": "12.50", "discount": "", "sku": "" },
+      { "group_id": 5, "nm": "CEBOLLA MORADA", "cnt": "0.605", "unitprice": "15.95", "price": "21.70", "discount": "", "sku": "0588970940​70" },
+      { "group_id": 6, "nm": "AGUACATE HASS K", "cnt": "1.255", "unitprice": "41.95", "price": "9.65", "discount": "1.54", "sku": "" },
+      { "group_id": 7, "nm": "BROCOLI", "cnt": "0.8", "unitprice": "34.95", "price": "52.65", "discount": "7.63", "sku": "" },
+      { "group_id": 8, "nm": "BOVE LECHE", "cnt": "1", "unitprice": "39.90", "price": "27.96", "discount": "16.80", "sku": "7501639303690" },
+      { "group_id": 9, "nm": "BOVE LECHE", "cnt": "1", "unitprice": "39.90", "price": "33.90", "discount": "6.00", "sku": "7501639303690" },
+      { "group_id": 10, "nm": "BOVE LECHE", "cnt": "1", "unitprice": "39.90", "price": "33.90", "discount": "6.00", "sku": "7501639303690" },
+      { "group_id": 11, "nm": "BOVE LECHE", "cnt": "1", "unitprice": "39.90", "price": "33.90", "discount": "6.00", "sku": "7501639303690" },
+      { "group_id": 12, "nm": "LECHUGA CH", "cnt": "1", "unitprice": "", "price": "13.50", "discount": "3.00", "sku": "" },
+      { "group_id": 13, "nm": "BETABEL KG", "cnt": "0.2", "unitprice": "16.50", "price": "5.50", "discount": "", "sku": "" },
+      { "group_id": 14, "nm": "CHAMPIDONE", "cnt": "1", "unitprice": "43.95", "price": "33.95", "discount": "10.00", "sku": "7501024202010" },
+      { "group_id": 15, "nm": "DE LA ROSA", "cnt": "1", "unitprice": "", "price": "128.90", "discount": "", "sku": "" },
+      { "group_id": 16, "nm": "MANZANA GO", "cnt": "1", "unitprice": "", "price": "23.95", "discount": "", "sku": "724869004022" },
+      { "group_id": 17, "nm": "AI-CALCETA", "cnt": "1", "unitprice": "19.90", "price": "15.90", "discount": "4.00", "sku": "6526291189165" },
+      { "group_id": 18, "nm": "AT-CALCETA", "cnt": "1", "unitprice": "19.90", "price": "15.90", "discount": "4.00", "sku": "6526292189178" },
+      { "group_id": 19, "nm": "hI-CALCETA", "cnt": "1", "unitprice": "19.90", "price": "15.90", "discount": "4.00", "sku": "6526290189163" },
+      { "group_id": 20, "nm": "AT-CALCETA", "cnt": "1", "unitprice": "19.90", "price": "15.90", "discount": "4.00", "sku": "6526290189163" },
+      { "group_id": 21, "nm": "D GARI POL", "cnt": "1", "unitprice": "13.50", "price": "11.50", "discount": "2.00", "sku": "735257002513" },
+      { "group_id": 22, "nm": "D GARI POL", "cnt": "1", "unitprice": "13.50", "price": "11.50", "discount": "2.00", "sku": "735257002513" },
+      { "group_id": 23, "nm": "QUESO PARM", "cnt": "1", "unitprice": "161.50", "price": "139.90", "discount": "21.60", "sku": "7503029075033" },
+      { "group_id": 24, "nm": "PAPA CAMBRAY KG", "cnt": "0.35", "unitprice": "19.95", "price": "6.98", "discount": "2.80", "sku": "" },
+      { "group_id": 25, "nm": "CHAMPIDONE", "cnt": "1", "unitprice": "43.95", "price": "33.95", "discount": "10.00", "sku": "7501024202010" },
+      { "group_id": 26, "nm": "NOCHE BUEN", "cnt": "1", "unitprice": "28.50", "price": "18.90", "discount": "9.60", "sku": "7501077506622" },
+      { "group_id": 27, "nm": "NOCHE BUEN", "cnt": "1", "unitprice": "28.50", "price": "18.90", "discount": "9.60", "sku": "7501077506622" },
+      { "group_id": 28, "nm": "MAIZ PALOM", "cnt": "1", "unitprice": "16.50", "price": "14.50", "discount": "2.00", "sku": "7501468700172" },
+      { "group_id": 29, "nm": "PAPA CAMBRAY KG", "cnt": "0.535", "unitprice": "19.95", "price": "10.67", "discount": "4.28", "sku": "" },
+      { "group_id": 30, "nm": "NOCHE BUEN", "cnt": "1", "unitprice": "28.50", "price": "18.90", "discount": "9.60", "sku": "7501077506622" },
+      { "group_id": 31, "nm": "FRAMBUESA", "cnt": "1", "unitprice": "67.95", "price": "48.95", "discount": "9.60", "sku": "7503016780057" },
+      { "group_id": 32, "nm": "HUELLITAS", "cnt": "1", "unitprice": "", "price": "0.19", "discount": "19.00", "sku": "" }
+    ],
+    "sub_total": {
+      "subtotal_price": "898.62",
+      "iva_price": "27.38",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "170.24",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "926.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "",
+      "card_last_digits": "66",
+      "total_items": "32"
+    }
+  },
+  "gt_text": "LA MISION SUPERMERCADOS\nMONTEMORELOS\nDiaz Ordaz 901 Centro LINARES\n8251640007\nMSU940322LJ4\n\nFecha: 2/13/2026 03:03:51 p.m.\nTransaccion: 20260213128​8\nPEDRIEL R 7501...\n$30.40\nJUMEX BEBI 7501...\n$35.30\nALPURA 7501...\n$29.90\nCEBOLIN P3 7501...\n$12.50\nCEBOLLA MORADA 0588970940​70 $1.40\n0.605KILOS\nOrig: $15.95 Ahorro:\n$21.70\nAGUACATE HASS K 200\n1.255KILOS $41.95\nOrig: Ahorro: $1.54\n$9.65\nBROCOLI\n0.8KILOS $34.95\nOrig: $47.95 Ahorro: $7.63\n$52.65\n1 BOVE LECHE 7501639303690\nOrig: $39.90 Ahorro: $16.80\n$27.96\n1 BOVE LECHE 7501639303690\nOrig: $39.90 Ahorro: $6.00\n$33.90\n1 BOVE LECHE 7501639303690\nOrig: $39.90 Ahorro: $6.00\n$33.90\n1 BOVE LECHE 7501639303690\nOrig: $39.90 Ahorro: $6.00\n$33.90\nLECHUGA CH\nOrig: Ahorro: $3.00\n$13.50\nBETABEL KG\n0.2KILOS $16.50\nOrig: $27.50 Ahorro:\n$5.50\n1 CHAMPIDONE 7501024202010\nOrig: $43.95 Ahorro: $10.00\n$33.95\n1 DE LA ROSA\n$128.90\n1 MANZANA GO 724869004022\nOrig: $27.95 Ahorro: $10.00\n$23.95\n1 AI-CALCETA 6526291189165 $4.00\nOrig: $19.90 Ahorro:\n$15.90\n1 AT-CALCETA 6526292189178 $4.00\nOrig: $19.90 Ahorro:\n$15.90\n1 hI-CALCETA 6526290189163 $4.00\nOrig: $19.90 Ahorro:\n$15.90\n1 AT-CALCETA 6526290189163 I\nOrig: $19.90 Ahorro: $4.00\n$15.90\n1 D GARI POL 735257002513\nOrig: $13.50 Ahorro: $2.00\n$11.50\n1 D GARI POL 735257002513\nOrig: $13.50 Ahorro: $2.00\n$11.50\n1 QUESO PARM 7503029075033\nOrig: $161.50 Ahorro: $21.60\n$139.90\nPAPA CAMBRAY KG 290\n0.35KILOS $19.95\nOrig: $27.95 Ahorro: $2.80\n$6.98\n1 CHAMPIDONE 7501024202010\nOrig: $43.95 Ahorro: $10.00\n$33.95\n1 NOCHE BUEN 7501077506622\nOrig: $28.50 Ahorro: $9.60\n$18.90\n1 NOCHE BUEN 7501077506622\nOrig: $28.50 Ahorro: $9.60\n$18.90\n1 MAIZ PALOM 7501468700172\nOrig: $16.50 Ahorro: $2.00\n$14.50\nPAPA CAMBRAY KG 290\n0.535KILOS $19.95\nOrig: $27.95 Ahorro: $4.28\n$10.67\n1 NOCHE BUEN 7501077506622\nOrig: $28.50 Ahorro: $9.60\n$18.90\n1 FRAMBUESA 7503016780057\nOrig: $67.95 Ahorro: $9.60\n$48.95\n1 HUELLITAS Ahorro: $19.00\n$0.19\nSubTotal: $898.62\nImpuestos: $27.38\nTotal: $926.00\nSANTANDER P.E.\nNum. Aut:397591 Referencia:636318*****66\n23\nTotal en letra( Novecientos Veintiseis PESOS\n00/100 M.N. )\nArticulos Comprados: 32\nPuntos acumulados por esta venta: 0\n\nSu Ahorro: $170.24\nEn La Mision sabemos lo que prefieres!!!\nLe Atendio: JESSICA YESENIA PENA GONZALEZ\nCajero: JESSICA YESENIA PENA GONZALEZ"
+}

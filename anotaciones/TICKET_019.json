@@ -1,0 +1,168 @@
+{
+  "ticket_id": "TICKET_019",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_019.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "LA MISION SUPERMERCADOS",
+      "store_rfc": "MSU940322LJ4",
+      "store_address": "Diaz Ordaz 901 Centro LINARES",
+      "store_phone": "8261650007",
+      "store_branch": "MONTEMORELOS",
+      "phone": "8261640007"
+    },
+    "receipt_info": {
+      "date": "1/30/2026",
+      "time": "04:54:51 p.m.",
+      "receipt_number": "202601301628",
+      "folio_fiscal": "",
+      "cashier": "JENNIFER IRANIA OYERVIDES RUIZ",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "LA VILLITA",
+        "cnt": "0.165",
+        "unitprice": "",
+        "price": "41.07",
+        "discount": "",
+        "sku": "0073"
+      },
+      {
+        "group_id": 2,
+        "nm": "LA VILLITA",
+        "cnt": "0.155",
+        "unitprice": "",
+        "price": "38.58",
+        "discount": "",
+        "sku": "0073"
+      },
+      {
+        "group_id": 3,
+        "nm": "NESQUIK PO.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "35.80",
+        "discount": "",
+        "sku": "7501058618597"
+      },
+      {
+        "group_id": 4,
+        "nm": "SAN RAFAEL.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "63.50",
+        "discount": "",
+        "sku": "75013820"
+      },
+      {
+        "group_id": 5,
+        "nm": "GRANJA LEC.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "21.50",
+        "discount": "5.20",
+        "sku": "7501158400306"
+      },
+      {
+        "group_id": 6,
+        "nm": "GRANJA LEC.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "21.50",
+        "discount": "5.20",
+        "sku": "7501158400306"
+      },
+      {
+        "group_id": 7,
+        "nm": "BIMBO MEDI.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "51.80",
+        "discount": "",
+        "sku": "7501000111503"
+      },
+      {
+        "group_id": 8,
+        "nm": "PAPAS CASE.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "49.90",
+        "discount": "",
+        "sku": "039465077807"
+      },
+      {
+        "group_id": 9,
+        "nm": "PAQUETXO Q.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "61.50",
+        "discount": "",
+        "sku": "7501011155008"
+      },
+      {
+        "group_id": 10,
+        "nm": "ROLES.",
+        "cnt": "2",
+        "unitprice": "",
+        "price": "25.80",
+        "discount": "",
+        "sku": "928"
+      },
+      {
+        "group_id": 11,
+        "nm": "DONA CHOCO.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "12.50",
+        "discount": "",
+        "sku": "941"
+      },
+      {
+        "group_id": 12,
+        "nm": "DONA MAPLE.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "12.50",
+        "discount": "",
+        "sku": "943"
+      },
+      {
+        "group_id": 13,
+        "nm": "PLATANO TABASCO.",
+        "cnt": "1.335",
+        "unitprice": "25.95",
+        "price": "34.64",
+        "discount": "5.34",
+        "sku": "51"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "455.92",
+      "iva_price": "14.67",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "15.74",
+      "other_tax": "0.01"
+    },
+    "total": {
+      "total_price": "470.60",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "",
+      "card_last_digits": "0770",
+      "total_items": "14"
+    }
+  },
+  "gt_text": "LA MISION SUPERMERCADOS\nMONTEMORELOS\nDiaz Ordaz 901 Centro LINARES\n8261640007\nMSU940322LJ4\n\nFecha:1/30/2026 04:54:51 p. m.\nTransaccion:202601301628\n0.165LA VILLITA. 0073 $41.07\n0.155LA VILLITA. 0073 $38.58\n1 NESQUIK PO. 7501058618597 I $35.80\n1 SAN RAFAEL. 75013820 $63.50\n1 GRANJA LEC. 7501158400306 $21.50\nOrig: $26.70. Ahorro: $5.20\n1 GRANJA LEC. 7501158400306 $21.50\nOrig: $26.70. Ahorro: $5.20\n1 BIMBO MEDI. 7501000111503 $51.80\n1 PAPAS CASE. 039465077807 I $49.90\n1 PAQUETXO Q. 7501011155008 I $61.50\n2 ROLES. 928 I $25.80\n1 DONA CHOCO. 941 I $12.50\n1 DONA MAPLE. 943 I $12.50\nPLATANO TABASCO. 51\n1.335KILOS. $25.95\nOrig: $29.95. Ahorro: $5.34\n$34.64\nSubTotal: $455.92\nImpuestos: $14.67\nAJUSTE$0.01\nTotal: $470.60\nSANTANDER P.E.\nNum. Aut:750042. Referencia:531180******07\n70 $470.60\nTotal en letra( Cuatrocientos Setenta PESOS\n60/100 M.N. )\nArticulos Comprados: 14\nPuntos acumulados por esta venta: 0\n\nSu Ahorro: $15.74\nEn La Mision sabemos lo que prefieres!!!\nLe Atendio: JENNIFER IRANIA OYERVIDES RUIZ\nCajero: JENNIFER IRANIA OYERVIDES RUIZ\n\n*202601301628*"
+}

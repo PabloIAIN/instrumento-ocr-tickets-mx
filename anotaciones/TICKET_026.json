@@ -1,0 +1,77 @@
+{
+  "ticket_id": "TICKET_026",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_026.jpg",
+    "receipt_type": "conveniencia",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "MAHEDA ALIMENTOS",
+      "store_rfc": "MAL1905039E0",
+      "store_address": "Manuel Doblado y simon Bolivar 12 Montemorelos ,Nuevo Leon 67530",
+      "store_phone": "826-263-8298",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "04/12/2025",
+      "time": "6:03:34 PM",
+      "receipt_number": "1028709",
+      "folio_fiscal": "",
+      "cashier": "Super Administrador",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "tang mango",
+        "cnt": "1.0",
+        "unitprice": "8.00",
+        "price": "8.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "Doritos nachos 245 grs",
+        "cnt": "1.0",
+        "unitprice": "50.00",
+        "price": "50.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 3,
+        "nm": "chaetos bolzaza",
+        "cnt": "1.0",
+        "unitprice": "28.00",
+        "price": "28.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "86.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "86.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "100.00",
+      "change": "14.00",
+      "card_last_digits": "",
+      "total_items": "3"
+    }
+  },
+  "gt_text": "MAHEDA ALIMENTOS\nMAL1905039E0\nManuel Doblado y simon Bolivar 1202\nMontemorelos ,Nuevo Leon\n67530\njm.maheda@gmail.com\n826-263-8298\n\nNo. TICKET: 1028709\nFECHA: 04/12/2025\nHORA: 6:03:34 PM\n\nCANT PCIO U. %DESC IMPORTE\n\ntang mango\n1.0 8.00 0.00 8.00\n\nDoritos nachos 245 grs\n1.0 50.00 0.00 50.00\n\nchaetos bolzaza\n1.0 28.00 0.00 28.00\n\nTOTAL: 86.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 100.00\nTARJETA: 0.00\nCREDITO: 0.00\nCAMBIO: 14.00\n\nCLIENTE\nPublico en General\nCAJERO\nSuper Administrador\n\nPAGINA PARA FACTURAR: maheda.sucfdi.mx"
+}

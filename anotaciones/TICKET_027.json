@@ -1,0 +1,68 @@
+{
+  "ticket_id": "TICKET_027",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_027.jpg",
+    "receipt_type": "conveniencia",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "MAHEDA ALIMENTOS",
+      "store_rfc": "MAL1905039E0",
+      "store_address": "Manuel Doblado y simon Bolivar 12 Montemorelos ,Nuevo Leon 67530",
+      "store_phone": "826-263-8298",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "23/11/2025",
+      "time": "7:00:00 PM",
+      "receipt_number": "779",
+      "folio_fiscal": "",
+      "cashier": "Super Administrador",
+      "terminal": "Caja 4 Puerta Nueva"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Agua Embotellada Ciel 600 Ml",
+        "cnt": "1.0",
+        "unitprice": "12.00",
+        "price": "12.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "Jugo mont Limon 500ml",
+        "cnt": "1.0",
+        "unitprice": "30.00",
+        "price": "30.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "42.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "42.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "50.00",
+      "change": "8.00",
+      "card_last_digits": "",
+      "total_items": "2"
+    }
+  },
+  "gt_text": "MAHEDA ALIMENTOS\nMAL1905039E0\nManuel Doblado y simon Bolivar 12\nMontemorelos ,Nuevo Leon\n67530\njm.maheda@gmail.com\n826-263-8298\n\nNo. TICKET: 779\nFECHA: 23/11/2025\nHORA: 7:00:00 PM\n\nCANT PCIO U. %DESC IMPORTE\n\nAgua Embotellada Ciel 600 Ml\n1.0 12.00 0.00 12.00\n\nJugo mont Limon 500ml\n1.0 30.00 0.00 30.00\n\nTOTAL: 42.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 50.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 0.00\nCREDITO: 0.00\nCAMBIO: 8.00\n\nCAJA\nCaja 4 Puerta Nueva\n\nCLIENTE\nPublico en General\n\nCAJERO\nSuper Administrador\n\nFACEBOOK.COM/MAHEDAALIMENTOS\n\nGRACIAS POR TU COMPRA"
+}

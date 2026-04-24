@@ -1,0 +1,68 @@
+{
+  "ticket_id": "TICKET_024",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_024.jpg",
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "MAHEDA ALIMENTOS",
+      "store_rfc": "MAL1905039E0",
+      "store_address": "Manuel Doblado y simon Bolivar 12 Montemorelos ,Nuevo Leon 67530",
+      "store_phone": "826-263-8298",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "27/01/2026",
+      "time": "9:27:56 PM",
+      "receipt_number": "1046089",
+      "folio_fiscal": "",
+      "cashier": "Super Administrador",
+      "terminal": "Caja 4 Puerta Nueva"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Topochico Sangria 600 Ml",
+        "cnt": "1.0",
+        "unitprice": "25.00",
+        "price": "25.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "PAKETAXO DARK 208 GR",
+        "cnt": "1.0",
+        "unitprice": "56.00",
+        "price": "56.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "81.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "81.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "100.00",
+      "change": "19.00",
+      "card_last_digits": "",
+      "total_items": "2"
+    }
+  },
+  "gt_text": "MAHEDA ALIMENTOS\nMAL1905039E0\nManuel Doblado y simon Bolivar 12\nMontemorelos ,Nuevo Leon\n67530\njm.maheda@gmail.com\n826-263-8298\n\nNo. TICKET: 1046089\nFECHA: 27/01/2026\nHORA: 9:27:56 PM\n\nCANT PCIO U. %DESC IMPORTE\n\nTopochico Sangria 600 Ml\n1.0 25.00 0.00 25.00\n\nPAKETAXO DARK 208 GR\n1.0 56.00 0.00 56.00\n\nTOTAL: 81.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 100.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 0.00\nCREDITO: 0.00\nCAMBIO: 19.00\n\nCAJA\nCaja 4 Puerta Nueva\n\nCLIENTE\nPublico en General\n\nCAJERO\nSuper Administrador\n\nFACEBOOK.COM/MAHEDAALIMENTOS\n\nGRACIAS POR TU COMPRA"
+}

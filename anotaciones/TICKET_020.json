@@ -1,0 +1,113 @@
+{
+  "ticket_id": "TICKET_020",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_020.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "COSTCO DE MEXICO S.A. DE C.V.",
+      "store_rfc": "CME-910715-UB9",
+      "store_address": "BLVD MAGNOCENTRO NO. 4 COL SAN FERNANDO LA HERRADURA HUIXQUILUCAN, C.P. 52760 EDO DE MEXICO",
+      "store_phone": "(81) 1224-0050",
+      "store_branch": "722/6304 MONTERREY III CARRETERA NACIONAL KILOMETRO 268+500, NUMERO 6001 COL BOSQUES DE VALLE ALTO, C.P 64989, MONTERREY, N.L. MEXICO"
+    },
+    "receipt_info": {
+      "date": "11/09/2025",
+      "time": "14:03",
+      "receipt_number": "TICKET: 2353",
+      "folio_fiscal": "",
+      "cashier": "903113",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "BROWNIE 2.2 KG",
+        "cnt": "1",
+        "unitprice": "244.49",
+        "price": "244.49",
+        "discount": "61.12",
+        "sku": "29017"
+      },
+      {
+        "group_id": 2,
+        "nm": "BROWNIE 2.2 KG",
+        "cnt": "1",
+        "unitprice": "244.49",
+        "price": "244.49",
+        "discount": "61.12",
+        "sku": "29017"
+      },
+      {
+        "group_id": 3,
+        "nm": "BROWNIE 2.2 KG",
+        "cnt": "1",
+        "unitprice": "244.49",
+        "price": "244.49",
+        "discount": "61.12",
+        "sku": "29017"
+      },
+      {
+        "group_id": 4,
+        "nm": "BROWNIE 2.2 KG",
+        "cnt": "1",
+        "unitprice": "244.49",
+        "price": "244.49",
+        "discount": "61.12",
+        "sku": "29017"
+      },
+      {
+        "group_id": 5,
+        "nm": "QUESO CHEDDAR",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "131.96",
+        "discount": "",
+        "sku": "1090667KS"
+      },
+      {
+        "group_id": 6,
+        "nm": "HUEVO GALLINA LIBR",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "87.87",
+        "discount": "",
+        "sku": "599603"
+      },
+      {
+        "group_id": 7,
+        "nm": "LECHE ENTERA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "90.94",
+        "discount": "",
+        "sku": "542426 KS"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "1044.25",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "23.45",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "1020.80",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "",
+      "card_last_digits": "7883",
+      "total_items": "7"
+    }
+  },
+  "gt_text": "COSTCO WHOLESALE\n\nCOSTCO DE MEXICO S.A. DE C.V.\nBLVD MAGNOCENTRO NO. 4\nCOL SAN FERNANDO LA HERRADURA\nHUIXQUILUCAN. C.P 52760 EDO DE MEXICO\nRFC. CME-910715-UB9\nSUCURSAL: 722/6304 MONTERREY III\nCARRETERA NACIONAL KILOMETRO 268+500.\nNUMERO 6001.\nCOL BOSQUES DE VALLE ALTO.\nC.P 64989. MONTERREY, N.L. MEXICO\nMonterrey. Nuevo Leon.\na 09 de NOVIEMBRE de 2025\nPAGO EN UNA SOLA EXHIBICION\nMEMBRESIA 000090021141\n\n4 U\n\nARTICULOS DESCRIPCION PRECIO\n**Inicio Items debajo del Carro\n**Fin Items debajo del Carro=0\n29017 BROWNIE 2.2 KG 244.49 A\nCUPON DE DESCUENTO 61.12-A\n29017 BROWNIE 2.2 KG 244.49 A\nCUPON DE DESCUENTO 61.12-A\n29017 BROWNIE 2.2 KG 244.49 A\nCUPON DE DESCUENTO 61.12-A\n29017 BROWNIE 2.2 KG 244.49 A\nCUPON DE DESCUENTO 61.12-A\n1090667KS QUESO CHEDDAR 131.96 A\n599603 HUEVO GALLINA LIBR 87.87 A\n542426 KS LECHE ENTERA 90.94 A\n\nSub-total 1,044.25\nDescuento 23.45-\nTotal 1,020.80\n\nPago:\nTC COSTCO 1,020.80\n\nTC COSTCO $$ 1,020.80\nTarjeta: **** **** **** 7883\nAUTO: 736109 TICKET: 2353\nMensualidades: 01\nPlan:NORMAL\n\nCAJERO 903113\nARTICULOS 7\n(UN MIL VEINTE PESOS 80/100 MN)\n\n7220120295110926​1403\n\n11/09/25 14:03 0722 12 0295 903113\nTICKET NECESARIO PARA DEVOLUCION\nGRACIAS POR SU VISITA!\nTELEFONO (81) 1224-0050\n\nEMITA SU FACTURA EL MISMO\nDIA DE LA COMPRA\nEN NUESTRO PORTAL:\n\nwww3.costco.com.mx/facturacion\n\nAL COMPRAR EN COSTCO DA EL\nCONSENTIMIENTO DE ESCANEAR SU\nTICKET AL SALIR.\n\nREGIMEN FISCAL: REGIMEN GENERAL\nDE LEY PERSONAS MORALES\n\nARTICULOS: 7\n\n4 U 11/09/2025 14:03"
+}

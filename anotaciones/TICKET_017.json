@@ -1,0 +1,86 @@
+{
+  "ticket_id": "TICKET_017",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_017.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "LA MISION SUPERMERCADOS",
+      "store_rfc": "MSU940322LJ4",
+      "store_address": "Diaz Ordaz 901 Centro LINARES",
+      "store_phone": "8261650007",
+      "store_branch": "MONTEMORELOS"
+    },
+    "receipt_info": {
+      "date": "11/28/2025",
+      "time": "05:00:55 p.m.",
+      "receipt_number": "202511281730",
+      "folio_fiscal": "",
+      "cashier": "MINERVA RUIZ JIMENEZ",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "DE LA ROSA",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "102.90",
+        "discount": "",
+        "sku": "724869004282"
+      },
+      {
+        "group_id": 2,
+        "nm": "MARINELA G.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "34.90",
+        "discount": "5.00",
+        "sku": "7503034672104"
+      },
+      {
+        "group_id": 3,
+        "nm": "MARINELA G.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "34.90",
+        "discount": "5.00",
+        "sku": "7503034672104"
+      },
+      {
+        "group_id": 4,
+        "nm": "REDONDEO C.",
+        "cnt": "1",
+        "unitprice": "",
+        "price": "0.30",
+        "discount": "",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "160.21",
+      "iva_price": "12.79",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "9.26",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "173.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "200.00",
+      "change": "27.00",
+      "card_last_digits": "",
+      "total_items": "4"
+    }
+  },
+  "gt_text": "LA MISION SUPERMERCADOS\nMONTEMORELOS\nDiaz Ordaz 901 Centro LINARES\n8261650007\nMSU940322LJ4\n\nFecha:11/28/2025 05:00:55 p. m.\nTransaccion:202511281730\n1 DE LA ROSA. 724869004282 I $102.90\n1 MARINELA G. 7503034672104 I $34.90\nOrig: $39.90. Ahorro: $5.00\n1 MARINELA G. 7503034672104 I $34.90\nOrig: $39.90. Ahorro: $5.00\n1 REDONDEO C. $0.30\nSubTotal: $160.21\nImpuestos: $12.79\nTotal: $173.00\nEFECTIVO. $200.00\nCambio. -$27.00\nTotal en letra( Ciento Setenta y Dos PESOS 9\n9/100 M.N. )\nArticulos Comprados: 4\nPuntos acumulados por esta venta: 0\n\nSu Ahorro: $9.26\nEn La Mision sabemos lo que prefieres!!!\nLe Atendio: MINERVA RUIZ JIMENEZ\nCajero: MINERVA RUIZ JIMENEZ\n\n*202511281730*"
+}

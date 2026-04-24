@@ -1,0 +1,77 @@
+{
+  "ticket_id": "TICKET_005",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_005.jpg"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "ALIMENTOS INTEGRONATURALES, S",
+      "store_rfc": "AIN8002073EA",
+      "store_address": "INT UNIVERSIDAD DE MONTEMOREL MONTEMORELOS,NUEVO LEON 67510",
+      "store_phone": "826 263 2142",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "07/09/2025",
+      "time": "9:12:36 AM",
+      "receipt_number": "720506",
+      "folio_fiscal": "",
+      "cashier": "Keyla Dmz.",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Danone Licuado Frutos Rojos c",
+        "cnt": "1.0",
+        "unitprice": "28.00",
+        "price": "28.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "Pan dulce",
+        "cnt": "1.0",
+        "unitprice": "12.00",
+        "price": "12.00",
+        "discount": "0.00",
+        "sku": ""
+      },
+      {
+        "group_id": 3,
+        "nm": "Pan Especial",
+        "cnt": "2.0",
+        "unitprice": "15.00",
+        "price": "30.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "70.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "70.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "200.00",
+      "change": "130.00",
+      "card_last_digits": "",
+      "total_items": "3"
+    }
+  },
+  "gt_text": "ALIMENTOS INTEGRONATURALES, S\nAIN8002073EA\nINT UNIVERSIDAD DE MONTEMOREL\nMONTEMORELOS,NUEVO LEON\n67510\nsoymartcfdi@colpac.com.mx\n826 263 2142\n\nNo. TICKET: 720506\nFECHA: 07/09/2025\nHORA: 9:12:36 AM\n\nCANT PCIO U. %DESCIMPORTE\n\nDanone Licuado Frutos Rojos c\n1.0 28.00 0.00 28.00\n\nPan dulce\n1.0 12.00 0.00 12.00\n\nPan Especial\n2.0 15.00 0.00 30.00\n\nTOTAL: 70.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 200.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 0.00\nCREDITO: 0.00\nCAMBIO: 130.00\n\nCAJA\nKeyla Dmz.\nCLIENTE\nPublico en General\nCAJERO\nKeyla Dmz.\n\nGracias por su compra\nwww.colpac.com.mx"
+}

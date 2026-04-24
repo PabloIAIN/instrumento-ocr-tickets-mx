@@ -1,0 +1,59 @@
+{
+  "ticket_id": "TICKET_013",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_013.jpg",
+    "receipt_type": "otro",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "Calca Digital Um",
+      "store_rfc": "CDI231206GC6",
+      "store_address": "Calle DOBLADO ENTRE AVE LIBERTAD NO. 1503 BARRIO MATAMOROS MONTEMORELOS, NUEVO LEON, MEXICO C.P 67510",
+      "store_phone": "8262635267",
+      "store_branch": "DIGICENTRO Express"
+    },
+    "receipt_info": {
+      "date": "10/02/2026",
+      "time": "16.16.14",
+      "receipt_number": "90262",
+      "folio_fiscal": "",
+      "cashier": "Rayilan Andres Nunez Sanchez",
+      "terminal": "Caja 2"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "ENGARGOLADO T/CARTA 100 HOJAS",
+        "cnt": "1.000",
+        "unitprice": "22.41",
+        "price": "22.41",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "22.41",
+      "iva_price": "3.59",
+      "iva_rate": "16%",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "26.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "",
+      "total_items": "1"
+    }
+  },
+  "gt_text": "DIGICENTRO Express\n\nUm\nCalca Digital Um\nCDI231206GC6\nCalle DOBLADO ENTRE AVE LIBERTAD NO. 1503 BARRIO\nMATAMOROS MONTEMORELOS, NUEVO LEON, MEXICO\nC.P 67510\nVentas@Copycentroexpress.Com\n8262635267\n\nNo. TICKET:90262\nFECHA: 10/02/2026 CLIENTE: PUBLICO EN\nHORA: 16.16.14 GENERAL\nCAJERO: Rayilan Andres Nunez\nCAJA: Sanchez\nCaja 2\n\nCANT PCIO U. %DESC Importe\nENGARGOLADO T/CARTA 100 HOJAS\n1.000 22.41 0.000 22.41\n\nSubtotal 22.41\nIVA 3.59\nTotal 26.00\n<<<<<<<<<< FORMAS DE PAGO >>>>>>>>>>>>>>\nEFECTIVO CHEQUE TARJETA\n0 0.00 26\nCREDITO VALE TRANSFERENCIA\n0 0 0\n\nCAMBIO: 0.0000\n\nPara facturar tu ticket escanea el QR\n\nhttps://facturacion-calca-digital.1smart.mx/\n\nPara facturar su ticket ingrese a la pagina"
+}

@@ -1,0 +1,57 @@
+# ============================================================
+# Imágenes de tickets reales (privacidad)
+# ============================================================
+# Contienen RFC, folios fiscales y últimos dígitos de tarjeta.
+# Solo se publican TICKET_001/002/003 como muestras.
+imagenes/TICKET_*.jpg
+!imagenes/TICKET_001.jpg
+!imagenes/TICKET_002.jpg
+!imagenes/TICKET_003.jpg
+
+# PDFs originales (no se publican)
+tickets_pdf/*.pdf
+
+# Salidas crudas de OCR por ticket (demasiado verbosas para el repo)
+resultados/salidas_ocr/
+
+# Documento de protocolo interno
+Correcciones_Protocolo_OCR.docx
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ============================================================
+# Sistema operativo
+# ============================================================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ============================================================
+# IDE
+# ============================================================
+.vscode/
+.idea/
+*.swp

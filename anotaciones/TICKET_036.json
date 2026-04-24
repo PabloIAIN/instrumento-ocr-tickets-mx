@@ -1,0 +1,68 @@
+{
+  "ticket_id": "TICKET_036",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_036.jpg",
+    "receipt_type": "supermercado",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "COSTCO DE MEXICO S.A. DE C.V.",
+      "store_rfc": "CME-910715-UB9",
+      "store_address": "BLVD. MAGNOCENTRO NO. 4 COL. SAN FERNANDO LA HERRADURA HUIXQUILUCAN, C.P. 52760 EDO DE MEXICO",
+      "store_phone": "(81) 1224-0050",
+      "store_branch": "722/5304 MONTERREY III CARRETERA NACIONAL KILOMETRO 268+500, NUMERO 5001 COL.BOSQUES DE VALLE ALTO, C.P. 64989, MONTERREY, N.L. MEXICO"
+    },
+    "receipt_info": {
+      "date": "02/22/2026",
+      "time": "14:49",
+      "receipt_number": "",
+      "folio_fiscal": "",
+      "cashier": "557280",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "BROWNIE 2.2 KG",
+        "cnt": "1",
+        "unitprice": "244.49",
+        "price": "244.49",
+        "discount": "",
+        "sku": "29017"
+      },
+      {
+        "group_id": 2,
+        "nm": "BROWNIE 2.2 KG",
+        "cnt": "1",
+        "unitprice": "244.49",
+        "price": "244.49",
+        "discount": "",
+        "sku": "29017"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "488.98",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "10.98",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "478.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "600.00",
+      "change": "122.00",
+      "card_last_digits": "",
+      "total_items": "2"
+    }
+  },
+  "gt_text": "COSTCO WHOLESALE\n\nCOSTCO DE MEXICO S.A. DE C.V.\nBLVD. MAGNOCENTRO NO. 4\nCOL. SAN FERNANDO LA HERRADURA\nHUIXQUILUCAN, C.P. 52760 EDO DE MEXICO\nRFC: CME-910715-UB9\nSUCURSAL: 722/5304 MONTERREY III\nCARRETERA NACIONAL KILOMETRO 268+500,\nNUMERO 5001,\nCOL.BOSQUES DE VALLE ALTO,\nC.P. 64989, MONTERREY, N.L. MEXICO\nMonterrey, Nuevo Leon,\na 22 de FEBRERO de 2026\nPAGO EN UNA SOLA EXHIBICION\nMEMBRESIA: 000090002141724​1\n\n2 W\n\nARTICULO#. DESCRIPCI PRECIO\n**Inicio Items debajo del Carro\n**Fin Items debajo del Carro=0\n29017 BROWNIE 2.2 KG 244.49 A\n29017 BROWNIE 2.2 KG 244.49 A\nSub-total 488.98\nDescuento 10.98-\nTotal 478.00\n\nPagos:\nEFECTIVO 600.00\nCAMBIO 122.00\n\nCAJERO: 557280\nARTICULOS 2\n(CUATRO CIENTOS SETENTA Y OCHO PESOS\n00/100 MN)\n\n7220060287022226​1449\n\n2/22/26 14:49 0722 06 0287 557280\nTICKET NECESARIO PARA DEVOLUCION\nGRACIAS POR SU VISITA!\nTELEFONO (81) 1224-0050\n\nEMITA SU FACTURA EL MISMO\nDIA DE LA COMPRA\nEN NUESTRO PORTAL:\n\nwww3.costco.com.mx/facturacion\n\nAL COMPRAR EN COSTCO DA EL\nCONSENTIMIENTO DE ESCANEAR SU\nTICKET AL SALIR.\n\nREGIMEN FISCAL: REGIMEN GENERAL\nDE LEY PERSONAS MORALES\n\nARTICULOS: 2\n\n2 W 02/22/2026 14:49"
+}

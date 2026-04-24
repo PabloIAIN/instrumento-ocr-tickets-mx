@@ -1,0 +1,86 @@
+{
+  "ticket_id": "TICKET_032",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_032.jpg",
+    "receipt_type": "cine",
+    "receipt_condition": "regular"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "EXHIBIDORA MEXICANA CINEPOLIS SA DE CV",
+      "store_rfc": "TCI121023F10",
+      "store_address": "ANTONIO DOVALI J. 70 TR A-P10 ZEDEC ED 32 STA FE ALV OBREGON CDMX CP 01210",
+      "store_phone": "",
+      "store_branch": "585-Mi Cine Montemorelos"
+    },
+    "receipt_info": {
+      "date": "29/10/2025",
+      "time": "07:38 pm",
+      "receipt_number": "1644545",
+      "folio_fiscal": "",
+      "cashier": "1056 Angeli Lopez",
+      "terminal": "585DUL03"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "ADULTO",
+        "cnt": "2",
+        "unitprice": "49.00",
+        "price": "98.00",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 2,
+        "nm": "AGUA 1LT",
+        "cnt": "2",
+        "unitprice": "36.00",
+        "price": "72.00",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 3,
+        "nm": "PALOMITAS JUMBO F",
+        "cnt": "1",
+        "unitprice": "82.00",
+        "price": "82.00",
+        "discount": "",
+        "sku": ""
+      },
+      {
+        "group_id": 4,
+        "nm": "PALOMITAS 1/2 CARAMELO JMB",
+        "cnt": "1",
+        "unitprice": "25.00",
+        "price": "25.00",
+        "discount": "",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "277.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "277.00",
+      "payment_method": "EFECTIVO",
+      "cash_given": "300.00",
+      "change": "23.00",
+      "card_last_digits": "",
+      "total_items": "4"
+    }
+  },
+  "gt_text": "585-Mi Cine Montemorelos\n\nNo. Trans: 1644545\nPunto de Venta: 585DUL03\nFecha: 29/10/2025 07:38 pm\n\nProducto/Cant TOTAL\nADULTO\n2 49.00 98.00\nAGUA 1LT\n2 36.00 72.00\nPALOMITAS JUMBO F\n1 82.00 82.00\nPALOMITAS 1/2 MANTEQ JMB\n1\nPALOMITAS 1/2 CARAMELO JMB\n1 25.00 25.00\n\nPagado Con:\nEFECTIVO: $ 300.00\nSubtotal: $277.00\nTOTAL: $277.00\ndoscientos setenta y siete pesos y cero centavos\nPrecios con IVA incluido\nCAMBIO: $23.00\nOpr :1056 Angeli Lopez\n\nDatos de facturacion\nNo. Transaccion: 1644545\nCine: 585-Mi Cine Montemorelos\nMonto $277.00\nFecha 29/10/2025\n\nEXHIBIDORA MEXICANA CINEPOLIS SA DE CV\nANTONIO DOVALI J. 70 TR A-P10\nZEDEC ED 32 STA FE ALV OBREGON\nCDMX CP 01210 TCI121023F10\nREGIMEN GENERAL DE LEY DE PERSONAS MORALES\n\nPuede solicitar su factura en el area de atencion\na clientes de este establecimiento o si lo prefiere,\npuede obtenerla en el portal:\n\nwww.cinepolis.com"
+}

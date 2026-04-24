@@ -1,0 +1,77 @@
+{
+  "ticket_id": "TICKET_014",
+  "metadata": {
+    "image_file": "TICKET_014.jpg",
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escáner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "farmacia",
+    "receipt_condition": "buena",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iaín Garza García",
+    "annotation_date": "2026-04-13"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "COMERCIALIZADORA FARMACEUTICA DE CHIAPAS",
+      "store_rfc": "CFC110121742",
+      "store_address": "ALFONSO REYES 100 G VALLE PONIENTE SECTOR OLINCA 66196 SANTA CATARINA NL SANTA CATARINA NUEVO LEON",
+      "store_phone": "",
+      "store_branch": "F A MONTERREY OTE. MONTEMORELOS AV. CARLOS CANTU S/N ZARAGOZA MONTEMORELOS MONTEMORELOS NUEVO LEON 67530"
+    },
+    "receipt_info": {
+      "date": "22/02/2025",
+      "time": "08:29",
+      "receipt_number": "V150121002138​45",
+      "folio_fiscal": "",
+      "cashier": "DIANA MARISOL ESCOBEDO LUNA",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "CRA CORP LACTOVIT RP",
+        "cnt": "1",
+        "unitprice": "76.72",
+        "price": "76.72",
+        "discount": "",
+        "sku": "8410190585​97"
+      },
+      {
+        "group_id": 2,
+        "nm": "POMADA BEPANTHEN 5%",
+        "cnt": "1",
+        "unitprice": "189.00",
+        "price": "189.00",
+        "discount": "",
+        "sku": "75010084271​30"
+      },
+      {
+        "group_id": 3,
+        "nm": "CRA FACIAL BABARIA A",
+        "cnt": "1",
+        "unitprice": "185.34",
+        "price": "185.34",
+        "discount": "",
+        "sku": "8410412100243"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "451.07",
+      "iva_price": "41.93",
+      "iva_rate": "16%",
+      "ieps_price": "",
+      "discount_total": "0.00",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "493.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "0.00",
+      "card_last_digits": "0310",
+      "total_items": "3"
+    }
+  },
+  "gt_text": "Farmacias del Ahorro\n\nCOMERCIALIZADORA FARMACEUTICA DE CHIAPAS\nREGIMEN FISCAL: 601-GENERAL DE LEY PERSONAS MORALES\nALFONSO REYES 100 G VALLE PONIENTE SECTOR OLINCA\n66196 SANTA CATARINA NL SANTA CATARINA NUEVO LEON\nRFC: CFC110121742\nLUGAR DE EXPEDICION: 67530\nF A MONTERREY OTE. MONTEMORELOS AV. CARLOS CANTU S/N\nZARAGOZA MONTEMORELOS MONTEMORELOS NUEVO LEON 67530\nV150121002138​45 22/02/2025 08:29\nTipo de Venta: CONTADO\nMultifuncional: DIANA MARISOL ESCOBEDO LUNA\nLe Atendio: DIANA MARISOL ESCOBEDO LUNA\nCantidad Descripcion Precio Importe\n1 CRA CORP LACTOVIT RP\nCodigo: 8410190585​97 $76.72 $76.72I\n1 POMADA BEPANTHEN 5%\nCodigo: 75010084271​30 $189.00 $189.00C\n1 CRA FACIAL BABARIA A\nCodigo: 8410412100243 $185.34 $185.34I\nTOTAL BASE: $451.07\nDESCUENTO: $0.00\nIVA: $41.93\nTOTAL A PAGAR: $493.00\nPAGO DEL CLIENTE: $493.00\nCAMBIO: $0.00\nCUATROCIENTOS NOVENTA Y TRES PESOS 00/100 M.N.\nDESGLOSE:\nSUBTOTAL IVA 0%: $189.00\nSUBTOTAL IVA 16%: $262.07\nSUBTOTAL VTA IVA EXENTO: $0.00\nI.V.A.%: $41.93\nFORMA DE PAGO:\nTARJETA DE DEBITO ACI (AD): $493.00\nAutorizacion : 001410\nTarjeta : XXXXXXXXXXX0310\nNo. Monedero: *********0616 Tran: 1610634505\nRecord Promocion: $56.56 Te faltan $43.44\nSaldo total del monedero: $34.31\nEsta compra acumulo $0.00\n****************************************\nAbono Especial e$4.93\n****************************************\nSu compra ha sido acumulada a su historial de\npromocion.\n\n¡¡¡ TU AHORRO $152.30 !!!\n¡VACUNATE YA! y protege a tu familia contra la\ninfluenza. Acude a tu sucursal cercana con tu\nmonedero del Ahorro y aprovecha la 4a aplicacion\nGRATIS. No aplica en caso de devolucion.\nCuenta con 30 dias naturales para solicitar su\nfactura electronica en sucursal donde hizo su\ncompra o escanee el codigo QR con su celular o\nabra la siguiente direccion\nhttps://1.fdah.mx/Rt3_3RwJQTU\n\nITU: 3b508659-29f1-ef11-95ec-e073e72d2efc\nV150121002​13846"
+}

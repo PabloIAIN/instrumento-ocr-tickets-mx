@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-04-13T21:51:15.125093",
+  "n_tickets": 35,
+  "alpha": 0.05,
+  "CER": {
+    "descriptivos": {
+      "Tesseract": {
+        "media": 34.3997,
+        "mediana": 30.93,
+        "std": 19.3511,
+        "min": 9.42,
+        "max": 100.0,
+        "iqr": 24.18,
+        "ci_lo": 28.3265,
+        "ci_hi": 41.0146
+      },
+      "EasyOCR": {
+        "media": 32.1611,
+        "mediana": 28.57,
+        "std": 15.328,
+        "min": 11.31,
+        "max": 65.77,
+        "iqr": 20.035,
+        "ci_lo": 27.2786,
+        "ci_hi": 37.3251
+      },
+      "Donut": {
+        "media": 133.9837,
+        "mediana": 140.36,
+        "std": 31.0248,
+        "min": 80.69,
+        "max": 194.86,
+        "iqr": 46.59,
+        "ci_lo": 123.8317,
+        "ci_hi": 144.0273
+      }
+    },
+    "friedman": {
+      "chi2": 53.3957,
+      "p_valor": 0.0,
+      "kendall_w": 0.7628,
+      "significativo": true
+    }
+  },
+  "WER": {
+    "descriptivos": {
+      "Tesseract": {
+        "media": 81.2634,
+        "mediana": 84.3,
+        "std": 29.8728,
+        "min": 28.67,
+        "max": 170.8,
+        "iqr": 32.005,
+        "ci_lo": 71.7561,
+        "ci_hi": 90.9507
+      },
+      "EasyOCR": {
+        "media": 92.954,
+        "mediana": 96.15,
+        "std": 21.0438,
+        "min": 48.76,
+        "max": 126.8,
+        "iqr": 34.77,
+        "ci_lo": 86.0177,
+        "ci_hi": 99.8139
+      },
+      "Donut": {
+        "media": 93.1897,
+        "mediana": 90.48,
+        "std": 17.3776,
+        "min": 61.79,
+        "max": 159.49,
+        "iqr": 10.545,
+        "ci_lo": 88.182,
+        "ci_hi": 99.3709
+      }
+    },
+    "friedman": {
+      "chi2": 7.5252,
+      "p_valor": 0.023224,
+      "kendall_w": 0.1075,
+      "significativo": true
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "ticket_id": "TICKET_001",
+  "metadata": {
+    "image_file": "TICKET_001.jpg",
+    "capture_date": "2024-11-15",
+    "capture_device": "Samsung Galaxy A54 - Cámara trasera 50MP",
+    "image_resolution_dpi": 300,
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iaín Garza García",
+    "annotation_date": "2024-11-16"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "CADENA COMERCIAL OXXO S.A. DE C.V.",
+      "store_rfc": "CCO8605231N4",
+      "store_address": "AV. UNIVERSIDAD 245 COL. CENTRO MONTEMORELOS N.L.",
+      "store_phone": "",
+      "store_branch": "OXXO UNIVERSIDAD"
+    },
+    "receipt_info": {
+      "date": "15/11/2024",
+      "time": "14:32:05",
+      "receipt_number": "TK-098234",
+      "folio_fiscal": "",
+      "cashier": "MARIA G",
+      "terminal": "CAJA 02"
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "COCA COLA 600ML",
+        "cnt": "2",
+        "unitprice": "18.00",
+        "price": "36.00",
+        "discount": "",
+        "sku": "7501055303182"
+      },
+      {
+        "group_id": 2,
+        "nm": "SABRITAS ORIGINAL 45G",
+        "cnt": "1",
+        "unitprice": "22.50",
+        "price": "22.50",
+        "discount": "",
+        "sku": "7501011115033"
+      },
+      {
+        "group_id": 3,
+        "nm": "GANSITO MARINELA",
+        "cnt": "1",
+        "unitprice": "23.00",
+        "price": "23.00",
+        "discount": "",
+        "sku": "7501000108015"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "81.50",
+      "iva_price": "13.04",
+      "iva_rate": "16%",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "94.54",
+      "payment_method": "EFECTIVO",
+      "cash_given": "100.00",
+      "change": "5.46",
+      "card_last_digits": "",
+      "total_items": "4"
+    }
+  },
+  "gt_text": "CADENA COMERCIAL OXXO S.A. DE C.V.\nCCO8605231N4\nAV. UNIVERSIDAD 245\nCOL. CENTRO MONTEMORELOS N.L.\nOXXO UNIVERSIDAD\nCAJA 02\n15/11/2024 14:32:05\nCAJERO: MARIA G\nTK-098234\n----------------------------------------\n2 COCA COLA 600ML          $36.00\n  7501055303182\n1 SABRITAS ORIGINAL 45G    $22.50\n  7501011115033\n1 GANSITO MARINELA         $23.00\n  7501000108015\n----------------------------------------\nSUBTOTAL                   $81.50\nIVA 16%                    $13.04\n----------------------------------------\nTOTAL                      $94.54\n4 ARTICULOS\n----------------------------------------\nEFECTIVO                  $100.00\nCAMBIO                      $5.46\n----------------------------------------\n***GRACIAS POR SU COMPRA***"
+}

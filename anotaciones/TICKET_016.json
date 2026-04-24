@@ -1,0 +1,59 @@
+{
+  "ticket_id": "TICKET_016",
+  "metadata": {
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escaner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iain Garza Garcia",
+    "annotation_date": "2026-04-13",
+    "image_file": "TICKET_016.jpg",
+    "receipt_type": "departamental",
+    "receipt_condition": "buena"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "HOME DEPOT MEXICO S. de R.L. de C.V.",
+      "store_rfc": "HDM-001017-AS1",
+      "store_address": "Av. Ricardo Margain # 605, CP 66267 COL. SANTA ENGRACIA, GARZA GARCIA NL",
+      "store_phone": "(811) - 734 - 2500",
+      "store_branch": "1175 Gonzalitos InsurgentesNO 3946 COL. Culinas de San Jeronimo CP. 64630 Nuevo Leon, Mexico"
+    },
+    "receipt_info": {
+      "date": "06/09/24",
+      "time": "15:29:44",
+      "receipt_number": "0117500601870060924972",
+      "folio_fiscal": "",
+      "cashier": "MA. S",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "CORTINERO AJUST 105X",
+        "cnt": "1",
+        "unitprice": "355.00",
+        "price": "355.00",
+        "discount": "",
+        "sku": "788319700148"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "355.00",
+      "iva_price": "48.97",
+      "iva_rate": "16%",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "355.00",
+      "payment_method": "TARJETA",
+      "cash_given": "",
+      "change": "",
+      "card_last_digits": "6617",
+      "total_items": "1"
+    }
+  },
+  "gt_text": "HOME DEPOT MEXICO S. de R.L. de C.V.\nAv. Ricardo Margain # 605, CP 66267\nCOL. SANTA ENGRACIA, GARZA GARCIA NL\nR.F.C. HDM-001017-AS1\n1175 Gonzalitos T:(81)1734-0370\nInsurgentesNO 3946\nCOL. Culinas de San JeronimoCP. 64630\nNuevo Leon, Mexico\nREGIMEN FISCAL\nREGIMEN GENERAL DE LEY PERSONAS MORALES\nTEL: (811) - 734 - 2500\n\nMA. S\nCONTADO\n\n788319700148 - TOME\nCORTINERO AJUST 105X $ 355.00\nTOTAL M.N. $ 355.00\nTOTAL IVA 16% INCLUIDO $ 48.97\n(3) BANC **************6617 $ 355.00\nAPROBADA: 845400\nAID:A0000000031010\nVISA CREDITO\nI@1 ARQC: 1842C324923D8CC1\nREVOLVENTE\n\nCUENTANOS COMO TE ATENDIMOS INGRESANDO A\nhttp://tuopinion.homedepot.com.mx\n!Unidos por la vivienda digna! Colecta 2024\nOBTENGA SUS FACTURAS EN EL MODULO DE\nSERVICIO AL CLIENTE, DESCARGUALA EN LINEA\nWWW.HOMEDEPOT.COM.MX O EN LOS KIOSCOS DE\nFACTURACION UBICADOS EN NUESTRAS TIENDAS.\nUSTED TIENE 60 DIAS PARA ESTE TRAMITE.\n\nATENCION A CLIENTES Y VENTAS POR\nTELEFONO: 800-00-46633\nGRACIAS POR SU COMPRA.\n\n0117500601870060924972\n1175 006 1052206 1870 06/09/24 15:29:44"
+}

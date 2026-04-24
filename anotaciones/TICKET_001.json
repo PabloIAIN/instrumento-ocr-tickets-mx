@@ -1,0 +1,59 @@
+{
+  "ticket_id": "TICKET_001",
+  "metadata": {
+    "image_file": "TICKET_001.jpg",
+    "capture_date": "2026-04-13",
+    "capture_device": "iPhone - Escáner de Notas iOS",
+    "image_resolution_dpi": 300,
+    "receipt_type": "conveniencia",
+    "receipt_condition": "buena",
+    "receipt_print_type": "termico",
+    "annotator": "Pablo Iaín Garza García",
+    "annotation_date": "2026-04-13"
+  },
+  "gt_parse": {
+    "store_info": {
+      "store_name": "ALIMENTOS INTEGRONATURALES, S",
+      "store_rfc": "AIN8002073EA",
+      "store_address": "INT UNIVERSIDAD DE MONTEMOREL MONTEMORELOS,NUEVO LEON 67510",
+      "store_phone": "826 263 2142",
+      "store_branch": ""
+    },
+    "receipt_info": {
+      "date": "22/01/2026",
+      "time": "2:05:39 PM",
+      "receipt_number": "742628",
+      "folio_fiscal": "",
+      "cashier": "Raquel de Ochoa",
+      "terminal": ""
+    },
+    "menu": [
+      {
+        "group_id": 1,
+        "nm": "Clorets 36,4g",
+        "cnt": "1.0",
+        "unitprice": "16.00",
+        "price": "16.00",
+        "discount": "0.00",
+        "sku": ""
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "16.00",
+      "iva_price": "",
+      "iva_rate": "",
+      "ieps_price": "",
+      "discount_total": "",
+      "other_tax": ""
+    },
+    "total": {
+      "total_price": "16.00",
+      "payment_method": "CREDITO",
+      "cash_given": "20.00",
+      "change": "4.00",
+      "card_last_digits": "",
+      "total_items": "1"
+    }
+  },
+  "gt_text": "ALIMENTOS INTEGRONATURALES, S\nAIN8002073EA\nINT UNIVERSIDAD DE MONTEMOREL\nMONTEMORELOS,NUEVO LEON\n67510\nsoymartcfdi@colpac.com.mx\n826 263 2142\n\nNo. TICKET: 742628\nFECHA: 22/01/2026\nHORA: 2:05:39 PM\n\nCANT PCIO U. %DESCIMPORTE\n\nClorets 36,4g\n1.0 16.00 0.00 16.00\n\n16.00\nTOTAL: 16.00\n<<<<<<< FORMAS DE PAGO >>>>>>>\nEFECTIVO: 20.00\nCHEQUE: 0.00\nVALES: 0.00\nTRANSFERENCIA: 0.00\nTARJETA: 0.00\nCREDITO: 0.00\nCAMBIO: 4.00\n\nCAJA\nCaja Raquel de Ochoa\nCLIENTE\nPublico en General\nCAJERO\nRaquel de Ochoa\n\nGracias por su compra\nwww.colpac.com.mx"
+}
